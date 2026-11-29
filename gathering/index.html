@@ -415,6 +415,111 @@ img[loading="lazy"] { background: var(--deep); }
   .flip.pulse .flip-inner { animation: none; }
 }
 
+
+/* ================= foto katalog ================= */
+.ph { margin: 0 0 16px; }
+.ph img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 12px; border: 1px solid var(--line2); }
+.paper .ph img { border-color: rgba(11,42,54,.12); }
+.why .card { padding: 14px 14px 20px; }
+.why .ph img { aspect-ratio: 16 / 9; }
+.layers .card { padding: 14px 14px 22px; }
+.layers .ph img { aspect-ratio: 16 / 9; }
+.layers .n { display: inline-block; margin-bottom: 6px; color: var(--glow); font-weight: 800; font-size: .85rem; }
+.layers h3 { font-size: 1.2rem; }
+.layers p { margin-top: 8px; color: var(--mist); font-size: .95rem; line-height: 1.6; }
+.layers .card.hl { border-color: rgba(242,196,109,.7); box-shadow: 0 0 0 1px rgba(242,196,109,.35) inset; }
+.layers .card.hl .n, .layers .card.hl h3 { color: #f2c46d; }
+.vcard.has-ph { padding: 16px 16px 30px; }
+.vcard.has-ph .ph { margin-bottom: 22px; }
+.vcard.has-ph > :not(.ph) { margin-left: 14px; margin-right: 14px; }
+.vcard.has-ph .ph img { aspect-ratio: 16 / 9.5; }
+.pick .card { display: block; padding: 12px 12px 16px; }
+.pick .ph { margin-bottom: 14px; }
+.pick-row { display: flex; align-items: center; gap: 14px; padding: 0 6px; }
+.sol-grid .card { padding: 14px 16px 22px; }
+.sol-grid .ph img { aspect-ratio: 16 / 11; }
+.sol-grid .card h3 { font-size: 1.15rem; }
+.format-row { align-items: flex-start; flex-direction: column; }
+.fmt-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; width: 100%; }
+.fmt { margin: 0; }
+.fmt img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 12px; border: 1px solid rgba(11,42,54,.14); }
+.fmt figcaption { margin-top: 8px; font-weight: 700; color: var(--paper-ink); }
+.timeline li { display: grid; grid-template-columns: 1fr 168px; align-items: center; gap: 16px; padding-bottom: 14px; min-height: 70px; }
+.timeline li img { width: 168px; height: 58px; object-fit: cover; border-radius: 10px; border: 1px solid var(--line2); display: block; }
+.timeline li.hl img { border-color: var(--glow); }
+.timeline li:last-child { min-height: 58px; }
+.timeline::before { left: 19px; }
+.face .art-wrap.photo { padding: 0; background: none; }
+.face .art-wrap.photo::before { display: none; }
+.face .art-wrap.photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 12px; }
+.quiz-result .art-wrap { padding: 0; }
+.quiz-result .art-wrap::before { display: none; }
+.quiz-result .art-wrap img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; }
+.acts.acts-ph { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 8px; margin-top: 8px; counter-reset: none; }
+.acts.acts-ph li { padding: 0; border: 0; font-size: .8rem; line-height: 1.3; counter-increment: none; }
+.acts.acts-ph li::before { content: none; }
+.acts.acts-ph img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 8px; margin-bottom: 5px; border: 1px solid var(--line2); }
+.tile-grid { display: grid; gap: 18px; }
+.tile-grid.t3 { grid-template-columns: repeat(3, 1fr); }
+.tile-grid.t4 { grid-template-columns: repeat(4, 1fr); }
+.tile { margin: 0; border-radius: 16px; overflow: hidden; border: 1px solid var(--line2); background: var(--ink); }
+.tile img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .5s ease; }
+.tile:hover img { transform: scale(1.04); }
+.tile figcaption { position: relative; padding: 14px 16px 16px; background: var(--ink); }
+.tile strong { display: block; color: #fff; font-size: 1.05rem; }
+.tile span { display: block; margin-top: 4px; color: var(--mist); font-size: .9rem; line-height: 1.5; }
+.tile.wide { grid-column: span 3; display: grid; grid-template-columns: 2fr 1fr; align-items: center; }
+.tile.wide img { aspect-ratio: auto; height: 100%; max-height: 300px; }
+.tile.wide figcaption { padding: 24px; }
+.ep-head { align-items: center; margin-bottom: 40px; }
+.ep-kicker { margin-top: 10px; color: var(--glow); font-weight: 800; letter-spacing: .04em; text-transform: uppercase; font-size: .9rem; }
+.ep-head .photo img { aspect-ratio: 16 / 11; }
+.ep-item { display: flex; gap: 14px; align-items: flex-start; padding: 16px; }
+.ep-item img { width: 76px; height: 76px; flex-shrink: 0; object-fit: cover; border-radius: 12px; border: 1px solid var(--line2); background: #06141c; }
+.ep-item h3 { font-size: 1rem; line-height: 1.3; }
+.ep-item p { margin-top: 6px; color: var(--mist); font-size: .87rem; line-height: 1.5; }
+.keung-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.keung { display: flex; gap: 12px; align-items: flex-start; }
+.keung .icon-chip { margin: 0; flex-shrink: 0; }
+.keung h3 { font-size: 1rem; }
+.keung p { margin-top: 4px; color: var(--mist); font-size: .88rem; line-height: 1.5; }
+.fp-hero img { aspect-ratio: 21 / 9; }
+@media (max-width: 1080px) {
+  .sol-grid { grid-template-columns: repeat(2, 1fr); }
+  .ep-grid, .keung-grid { grid-template-columns: repeat(2, 1fr); }
+  .tile-grid.t4 { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 720px) {
+  .why .card { display: grid; grid-template-columns: 112px 1fr; column-gap: 14px; align-items: center; padding: 10px 14px 10px 10px; }
+  .why .card .ph { grid-row: span 2; margin: 0; }
+  .why .ph img { aspect-ratio: 4 / 3; }
+  .fmt-grid { grid-template-columns: repeat(2, 1fr); }
+  .timeline li { grid-template-columns: 1fr 112px; gap: 12px; }
+  .timeline li img { width: 112px; height: 46px; }
+  .ep-grid, .keung-grid, .sol-grid { grid-template-columns: 1fr; }
+  .tile-grid.t3, .tile-grid.t4 { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .tile figcaption { padding: 10px 12px 12px; }
+  .tile strong { font-size: .95rem; }
+  .tile span { font-size: .84rem; }
+  .tile.wide { grid-column: 1 / -1; grid-template-columns: 1fr; }
+  .tile.wide img { aspect-ratio: 16 / 9; height: auto; }
+  .fp-hero img { aspect-ratio: 16 / 10; }
+}
+@media (max-width: 420px) { .tile-grid.t3 { grid-template-columns: 1fr; } }
+
+/* kartu program: sisi belakang mengikuti tinggi sisi depan */
+.flip-inner { position: relative; }
+.flip .back { position: absolute; inset: 0; overflow-y: auto; scrollbar-width: thin; }
+.acts.acts-ph { grid-template-columns: repeat(3, 1fr); gap: 10px 8px; }
+.acts.acts-ph li { font-size: .74rem; line-height: 1.25; }
+.acts.acts-ph img { aspect-ratio: 4 / 3; }
+.sol-grid { align-items: start; }
+.sol-grid .card.wide-list ul { columns: 2; column-gap: 18px; }
+.sol-grid .card.wide-list li { break-inside: avoid; }
+@media (max-width: 1080px) and (min-width: 721px) { .sol-grid .card.wide-list { grid-column: span 2; } }
+.flip .back .flip-btn { position: sticky; bottom: 0; margin-top: 12px; background: #0b2a36; box-shadow: 0 -10px 16px #08202b; }
+@media (prefers-reduced-motion: reduce) { .flip .back { position: absolute; } }
+
 /* ---- galeri ---- */
 .gal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
 .gal-item { margin: 0; cursor: zoom-in; border-radius: 16px; overflow: hidden; border: 1px solid var(--line2); background: var(--deep); }
@@ -467,12 +572,12 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
           <a class="btn btn-solid" href="#rancang">Rancang gathering Anda</a>
           <a class="btn btn-ghost" href="#signature">Lihat signature program</a>
         </div>
-        <a class="dl-link" href="../unduh/nlo-katalog-the-art-of-gathering.pdf" download><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Unduh katalog lengkap (PDF, 21 halaman, 6,7 MB)</a>
+        <a class="dl-link" href="../unduh/nlo-katalog-the-art-of-gathering.pdf" download><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Unduh katalog lengkap (PDF, 21 halaman, 9,2 MB)</a>
       </div>
       <div class="collage">
-        <img data-cms-img="gathering.foto.hero-team-building" src="../img/hero-team-building.webp" srcset="../img/hero-team-building-420.webp 420w, ../img/hero-team-building.webp 710w" sizes="(max-width: 960px) calc(100vw - 36px), 45vw" width="710" height="473" decoding="async" fetchpriority="high" alt="Peserta bermain permainan tim di dalam ruangan, dengan panggung bertuliskan Team Building">
-        <img data-cms-img="gathering.foto.hero-bola-besar" src="../img/hero-bola-besar.webp" srcset="../img/hero-bola-besar-420.webp 420w, ../img/hero-bola-besar.webp 539w" sizes="(max-width: 960px) 48vw, 22vw" width="539" height="539" decoding="async" loading="lazy" alt="Peserta bermain bola besar di lapangan outdoor">
-        <img data-cms-img="gathering.foto.hero-human-knot" src="../img/hero-human-knot.webp" srcset="../img/hero-human-knot-420.webp 420w, ../img/hero-human-knot.webp 588w" sizes="(max-width: 960px) 48vw, 22vw" width="588" height="589" decoding="async" loading="lazy" alt="Tim membentuk human knot dengan saling menggenggam tangan">
+        <img data-cms-img="gathering.foto.hero-team-building" src="../img/katalog/hero-cover.webp" srcset="../img/katalog/hero-cover-560.webp 560w, ../img/katalog/hero-cover.webp 1200w" sizes="(max-width: 960px) calc(100vw - 36px), 45vw" width="1200" height="675" decoding="async" fetchpriority="high" alt="Peserta employee gathering berkaus Stronger Together menyatukan tangan di depan panggung outdoor">
+        <img data-cms-img="gathering.foto.hero-bola-besar" src="../img/katalog/hero-filosofi.webp" srcset="../img/katalog/hero-filosofi-560.webp 560w, ../img/katalog/hero-filosofi.webp 960w" sizes="(max-width: 960px) 48vw, 22vw" width="960" height="559" decoding="async" loading="lazy" alt="Enam peserta bekerja sama menyusun balok kayu dengan tali di hutan">
+        <img data-cms-img="gathering.foto.hero-human-knot" src="../img/katalog/sig-0.webp" srcset="../img/katalog/sig-0-560.webp 560w, ../img/katalog/sig-0.webp 960w" sizes="(max-width: 960px) 48vw, 22vw" width="960" height="519" decoding="async" loading="lazy" alt="Tim Amazing Race membaca peta bersama di samping mobil offroad">
       </div>
     </div>
   </section>
@@ -487,6 +592,8 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
       <a href="#alur">Alur program</a>
       <a href="#rancang">Rancang</a>
       <a href="#signature">Signature program</a>
+      <a href="#event-production">Event production</a>
+      <a href="#final-project">Final project</a>
       <a href="#hiburan">Hiburan &amp; dokumentasi</a>
       <a href="#galeri" hidden>Galeri</a>
       <a href="#faq">Tanya jawab</a>
@@ -501,11 +608,11 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <p class="lead" data-cms="gathering.mengapa.lead">Program ini menjadi media strategis untuk lima hal berikut.</p>
       </div>
       <div class="grid g5">
-        <div class="card reveal"><div class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></div><span class="n">01</span><h3>Membangun engagement karyawan yang lebih kuat</h3></div>
-        <div class="card reveal d1"><div class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg></div><span class="n">02</span><h3>Mempererat sinergi antar tim dan divisi</h3></div>
-        <div class="card reveal d2"><div class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></div><span class="n">03</span><h3>Memperkuat budaya kerja yang positif</h3></div>
-        <div class="card reveal d3"><div class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg></div><span class="n">04</span><h3>Menciptakan komunikasi yang lebih terbuka dan efektif</h3></div>
-        <div class="card reveal d4"><div class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></div><span class="n">05</span><h3>Meningkatkan rasa percaya dan kebersamaan</h3></div>
+        <div class="card reveal"><figure class="ph"><img src="../img/katalog/why-1.webp" width="477" height="266" decoding="async" loading="lazy" alt="Rekan kerja saling tos dengan gembira"></figure><span class="n">01</span><h3>Membangun engagement karyawan yang lebih kuat</h3></div>
+        <div class="card reveal d1"><figure class="ph"><img src="../img/katalog/why-2.webp" width="477" height="261" decoding="async" loading="lazy" alt="Tim lintas divisi berdiskusi di meja kerja"></figure><span class="n">02</span><h3>Mempererat sinergi antar tim dan divisi</h3></div>
+        <div class="card reveal d2"><figure class="ph"><img src="../img/katalog/why-3.webp" width="477" height="256" decoding="async" loading="lazy" alt="Karyawan tersenyum bersama di kantor"></figure><span class="n">03</span><h3>Memperkuat budaya kerja yang positif</h3></div>
+        <div class="card reveal d3"><figure class="ph"><img src="../img/katalog/why-4.webp" width="477" height="261" decoding="async" loading="lazy" alt="Dua rekan kerja berbincang dengan terbuka"></figure><span class="n">04</span><h3>Menciptakan komunikasi yang lebih terbuka dan efektif</h3></div>
+        <div class="card reveal d4"><figure class="ph"><img src="../img/katalog/why-5.webp" width="477" height="266" decoding="async" loading="lazy" alt="Rekan kerja saling merangkul di taman"></figure><span class="n">05</span><h3>Meningkatkan rasa percaya dan kebersamaan</h3></div>
       </div>
     </div>
   </section>
@@ -517,16 +624,13 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <h2 data-cms="gathering.pengalaman.judul">Dari fun ke experience.</h2>
         <p class="lead" data-cms="gathering.pengalaman.lead">Employee gathering modern ala NLO dibangun dari enam lapisan pengalaman.</p>
       </div>
-      <div class="reveal">
-        <div class="stairs">
-          <div class="step"><svg class="ic" aria-hidden="true"><use href="#i-smile"/></svg>Fun</div>
-          <div class="step"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>Team Building</div>
-          <div class="step"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg>Collaboration</div>
-          <div class="step"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg>Celebration</div>
-          <div class="step hl"><svg class="ic" aria-hidden="true"><use href="#i-bulb"/></svg>Experiential Learning</div>
-          <div class="step"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>Company Culture</div>
-        </div>
-        <div class="stairs-base"></div>
+      <div class="grid g3 layers">
+        <article class="card layer reveal"><figure class="ph"><img src="../img/katalog/layer-fun.webp" width="585" height="358" decoding="async" loading="lazy" alt="Peserta tertawa saat bermain tarik tambang"></figure><span class="n">01</span><h3>Fun</h3><p>Menciptakan suasana menyenangkan yang membangun energi dan semangat positif.</p></article>
+        <article class="card layer reveal d1"><figure class="ph"><img src="../img/katalog/layer-tb.webp" width="600" height="340" decoding="async" loading="lazy" alt="Tim menyatukan tangan di tengah lingkaran"></figure><span class="n">02</span><h3>Team Building</h3><p>Memperkuat hubungan, kepercayaan, dan kekompakan antar anggota tim melalui aktivitas kolaboratif.</p></article>
+        <article class="card layer reveal d2"><figure class="ph"><img src="../img/katalog/layer-collab.webp" width="600" height="342" decoding="async" loading="lazy" alt="Tim berdiskusi bersama di meja kerja"></figure><span class="n">03</span><h3>Collaboration</h3><p>Mendorong kolaborasi efektif untuk mencapai tujuan bersama dengan nilai saling menghargai.</p></article>
+        <article class="card layer reveal"><figure class="ph"><img src="../img/katalog/layer-celebration.webp" width="585" height="333" decoding="async" loading="lazy" alt="Tim mengangkat piala di tengah hujan konfeti"></figure><span class="n">04</span><h3>Celebration</h3><p>Memberikan apresiasi atas pencapaian dan kontribusi sebagai bentuk motivasi dan rasa bangga.</p></article>
+        <article class="card layer hl reveal d1"><figure class="ph"><img src="../img/katalog/layer-exp.webp" width="600" height="340" decoding="async" loading="lazy" alt="Fasilitator memandu sesi Learning by Doing"></figure><span class="n">05</span><h3>Experiential Learning</h3><p>Belajar dari pengalaman nyata yang menginspirasi, relevan, dan memberikan dampak jangka panjang.</p></article>
+        <article class="card layer reveal d2"><figure class="ph"><img src="../img/katalog/layer-culture.webp" width="600" height="318" decoding="async" loading="lazy" alt="Barisan karyawan saling merangkul di halaman kantor"></figure><span class="n">06</span><h3>Company Culture</h3><p>Memperkuat nilai, identitas, dan budaya perusahaan untuk menciptakan lingkungan kerja yang positif.</p></article>
       </div>
       <p class="note reveal">Lapisan Experiential Learning adalah yang kami perdalam lewat seminar dan debrief, dijelaskan di bagian berikut.</p>
     </div>
@@ -540,14 +644,14 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <p class="lead" data-cms="gathering.nilai.lead">Dari fun menuju impact. Keseruan adalah pintu masuk, dan setiap program dapat dilengkapi seminar serta debrief yang menghubungkan permainan dengan tujuan bisnis tim Anda.</p>
       </div>
       <div class="grid g2">
-        <div class="card vcard reveal" style="background:var(--ink);">
-          <div class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg></div>
+        <div class="card vcard has-ph reveal" style="background:var(--ink);">
+          <figure class="ph"><img src="../img/katalog/nilai-seminar.webp" srcset="../img/katalog/nilai-seminar-560.webp 560w, ../img/katalog/nilai-seminar.webp 960w" sizes="(max-width: 720px) calc(100vw - 36px), 45vw" width="960" height="578" decoding="async" loading="lazy" alt="Fasilitator membawakan seminar Connecting Fun to Impact di depan peserta"></figure>
           <h3>Sesi seminar khusus</h3>
           <p>Satu sesi seminar terpisah bersama fasilitator atau trainer, di dalam rangkaian gathering. Topiknya spesifik, misalnya komunikasi, kolaborasi, atau kepemimpinan, dan dikaitkan langsung dengan pengalaman hari itu.</p>
           <span class="tag">1 sesi</span>
         </div>
-        <div class="card vcard reveal d1" style="background:var(--ink);">
-          <div class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></div>
+        <div class="card vcard has-ph reveal d1" style="background:var(--ink);">
+          <figure class="ph"><img src="../img/katalog/nilai-debrief.webp" srcset="../img/katalog/nilai-debrief-560.webp 560w, ../img/katalog/nilai-debrief.webp 960w" sizes="(max-width: 720px) calc(100vw - 36px), 45vw" width="960" height="553" decoding="async" loading="lazy" alt="Game master memimpin debrief bersama peserta yang duduk melingkar di lapangan"></figure>
           <h3>Game master debrief</h3>
           <p>Dibawakan langsung di lapangan setelah aktivitas selesai. Momentum dan emosi permainan ditangkap, lalu ditarik menjadi insight kerja tim secara reflektif.</p>
           <span class="tag">Di lapangan</span>
@@ -558,12 +662,12 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
       <h3 class="sub-h reveal" style="margin-top:72px;font-size:1.6rem;">Mengapa memilih Need Learning Organizer?</h3>
       <p class="lead reveal" style="margin-bottom:28px;">Bukan hanya membuat keseruan. Kami merancang pengalaman yang terus dibicarakan bahkan setelah acara selesai.</p>
       <div class="grid g3 pick">
-        <div class="card reveal"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg></span><h3>Customize program</h3></div>
-        <div class="card reveal d1"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-bulb"/></svg></span><h3>Learning experience</h3></div>
-        <div class="card reveal d2"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-gamepad"/></svg></span><h3>Creative games</h3></div>
-        <div class="card reveal"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>Safety first</h3></div>
-        <div class="card reveal d1"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg></span><h3>Professional facilitator</h3></div>
-        <div class="card reveal d2"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg></span><h3>Multimedia documentation</h3></div>
+        <div class="card reveal"><figure class="ph"><img src="../img/katalog/pick-customize.webp" width="600" height="458" decoding="async" loading="lazy" alt="Konsultan NLO menyusun rencana program bersama klien"></figure><div class="pick-row"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg></span><h3>Customize program</h3></div></div>
+        <div class="card reveal d1"><figure class="ph"><img src="../img/katalog/pick-learning.webp" width="600" height="447" decoding="async" loading="lazy" alt="Fasilitator menjelaskan siklus experiential learning di depan peserta"></figure><div class="pick-row"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg></span><h3>Learning experience</h3></div></div>
+        <div class="card reveal d2"><figure class="ph"><img src="../img/katalog/pick-games.webp" width="600" height="454" decoding="async" loading="lazy" alt="Peserta bermain permainan tim dengan bola di pantai"></figure><div class="pick-row"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-gamepad"/></svg></span><h3>Creative games</h3></div></div>
+        <div class="card reveal"><figure class="ph"><img src="../img/katalog/pick-safety.webp" width="600" height="459" decoding="async" loading="lazy" alt="Tim keselamatan NLO memberi briefing kepada peserta berpelampung dan helm"></figure><div class="pick-row"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>Safety first</h3></div></div>
+        <div class="card reveal d1"><figure class="ph"><img src="../img/katalog/pick-facilitator.webp" width="600" height="449" decoding="async" loading="lazy" alt="Fasilitator profesional berbicara di depan peserta"></figure><div class="pick-row"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg></span><h3>Professional facilitator</h3></div></div>
+        <div class="card reveal d2"><figure class="ph"><img src="../img/katalog/pick-docs.webp" width="600" height="456" decoding="async" loading="lazy" alt="Videografer NLO merekam kegiatan di lapangan"></figure><div class="pick-row"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg></span><h3>Multimedia documentation</h3></div></div>
       </div>
     </div>
   </section>
@@ -575,46 +679,15 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <h2 data-cms="gathering.solusi.judul">Solusi gathering untuk perusahaan Anda.</h2>
         <p class="lead" data-cms="gathering.solusi.lead">Konsep program yang dapat disesuaikan dengan kebutuhan perusahaan Anda.</p>
       </div>
-      <div class="grid g3">
-        <div class="card reveal">
-          <div class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></div>
-          <h3>Corporate gathering</h3>
-          <ul>
-            <li>Customized experience<small>Fleksibel: tema, lokasi, durasi, dan tujuan tim</small></li>
-            <li>Domestik dan international city tour</li>
-            <li>Company outing</li>
-            <li>Annual gathering</li>
-            <li>Employee appreciation</li>
-            <li>Family gathering</li>
-            <li>Gala dinner</li>
-          </ul>
-        </div>
-        <div class="card reveal d1">
-          <div class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg></div>
-          <h3>Team development and engagement</h3>
-          <ul>
-            <li>Team building</li>
-            <li>Amazing race<small>Khusus outdoor</small></li>
-            <li>Master chef challenge</li>
-            <li>Treasure hunt</li>
-            <li>Business simulation</li>
-            <li>Escape challenge</li>
-            <li>Team olympics</li>
-            <li>Fun games</li>
-            <li>Traditional games</li>
-          </ul>
-        </div>
-        <div class="card reveal d2">
-          <div class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></div>
-          <h3>CSR experience</h3>
-          <ul>
-            <li>Charity challenge</li>
-          </ul>
-        </div>
+      <div class="grid g4 sol-grid">
+        <div class="card reveal"><figure class="ph"><img src="../img/katalog/sol-corporate.webp" width="444" height="664" decoding="async" loading="lazy" alt="Sekelompok rekan kerja mengangkat tangan menyambut matahari terbenam di pantai"></figure><h3>Corporate gathering</h3><ul><li>Company outing</li><li>Annual gathering</li><li>Employee appreciation</li><li>Family gathering</li><li>Gala dinner</li></ul></div>
+        <div class="card reveal d1"><figure class="ph"><img src="../img/katalog/sol-custom.webp" width="427" height="289" decoding="async" loading="lazy" alt="Kamera, paspor, dan topi di atas peta dengan latar gedung pencakar langit"></figure><h3>Customized experience</h3><ul><li>Fleksibel<small>Tema, lokasi, durasi, dan tujuan tim</small></li><li>Domestik dan international city tour</li></ul></div>
+        <div class="card wide-list reveal d2"><figure class="ph"><img src="../img/katalog/sol-teamdev.webp" width="594" height="820" decoding="async" loading="lazy" alt="Kolase aktivitas tim: tali, memasak, rafting, paint ball, dan VW tour"></figure><h3>Team development and engagement</h3><ul><li>Team building</li><li>Amazing race<small>Khusus outdoor</small></li><li>Master chef challenge</li><li>Treasure hunt</li><li>Business simulation</li><li>Escape challenge</li><li>Team olympics</li><li>Fun games</li><li>Traditional games</li><li>Paint ball</li><li>Offroad</li><li>Rafting</li><li>Squid game</li><li>VW tour</li></ul></div>
+        <div class="card reveal d3"><figure class="ph"><img src="../img/katalog/sol-csr.webp" width="540" height="401" decoding="async" loading="lazy" alt="Tangan menanam bibit pohon di tanah"></figure><h3>CSR experience</h3><ul><li>Charity challenge</li></ul></div>
       </div>
       <div class="format-row reveal">
         <span class="lbl">Tersedia dalam format:</span>
-        <div class="chips on"><span>Indoor</span><span>Outdoor</span><span>Virtual</span><span>Hybrid</span></div>
+        <div class="fmt-grid"><figure class="fmt"><img src="../img/katalog/fmt-indoor.webp" width="369" height="180" decoding="async" loading="lazy" alt="Ruang meeting dengan meja bundar untuk acara indoor"><figcaption>Indoor</figcaption></figure><figure class="fmt"><img src="../img/katalog/fmt-outdoor.webp" width="359" height="180" decoding="async" loading="lazy" alt="Peserta berbaris di padang rumput dengan latar pegunungan"><figcaption>Outdoor</figcaption></figure><figure class="fmt"><img src="../img/katalog/fmt-virtual.webp" width="351" height="180" decoding="async" loading="lazy" alt="Layar laptop menampilkan peserta konferensi video"><figcaption>Virtual</figcaption></figure><figure class="fmt"><img src="../img/katalog/fmt-hybrid.webp" width="364" height="180" decoding="async" loading="lazy" alt="Pembicara di ruangan dengan layar berisi peserta daring"><figcaption>Hybrid</figcaption></figure></div>
       </div>
     </div>
   </section>
@@ -628,15 +701,15 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
       </div>
       <div class="split top">
         <ol class="timeline reveal">
-          <li><span class="num">01</span>Arrival</li>
-          <li><span class="num">02</span>Ice breaking</li>
-          <li><span class="num">03</span>Main activities</li>
-          <li><span class="num">04</span>Team challenge</li>
-          <li><span class="num">05</span>Lunch</li>
-          <li><span class="num">06</span>Entertainment</li>
-          <li class="hl"><span class="num">07</span>Reflection and debrief, seminar</li>
-          <li><span class="num">08</span>Awarding</li>
-          <li><span class="num">09</span>Closing</li>
+          <li><span class="num">01</span><span class="tl-t">Arrival</span><img src="../img/katalog/alur-1.webp" width="720" height="161" decoding="async" loading="lazy" alt="Peserta melakukan registrasi saat kedatangan"></li>
+          <li><span class="num">02</span><span class="tl-t">Ice breaking</span><img src="../img/katalog/alur-2.webp" width="720" height="158" decoding="async" loading="lazy" alt="Peserta ice breaking dengan gerakan tangan bersama"></li>
+          <li><span class="num">03</span><span class="tl-t">Main activities</span><img src="../img/katalog/alur-3.webp" width="720" height="157" decoding="async" loading="lazy" alt="Peserta mengikuti aktivitas utama di aula"></li>
+          <li><span class="num">04</span><span class="tl-t">Team challenge</span><img src="../img/katalog/alur-4.webp" width="720" height="156" decoding="async" loading="lazy" alt="Tim menyelesaikan tantangan bersama"></li>
+          <li><span class="num">05</span><span class="tl-t">Lunch</span><img src="../img/katalog/alur-5.webp" width="720" height="154" decoding="async" loading="lazy" alt="Peserta makan siang bersama"></li>
+          <li><span class="num">06</span><span class="tl-t">Entertainment</span><img src="../img/katalog/alur-6.webp" width="720" height="152" decoding="async" loading="lazy" alt="Band tampil di panggung hiburan"></li>
+          <li class="hl"><span class="num">07</span><span class="tl-t">Reflection and debrief, seminar</span><img src="../img/katalog/alur-7.webp" width="720" height="165" decoding="async" loading="lazy" alt="Peserta mengikuti sesi refleksi, debrief, dan seminar"></li>
+          <li><span class="num">08</span><span class="tl-t">Awarding</span><img src="../img/katalog/alur-8.webp" width="720" height="156" decoding="async" loading="lazy" alt="Pemenang menerima penghargaan di panggung"></li>
+          <li><span class="num">09</span><span class="tl-t">Closing</span><img src="../img/katalog/alur-9.webp" width="720" height="150" decoding="async" loading="lazy" alt="Seluruh peserta merangkul bersama saat penutupan"></li>
         </ol>
         <div class="reveal d1">
           <figure class="photo"><img data-cms-img="gathering.foto.alur-lomba" src="../img/alur-lomba.webp" srcset="../img/alur-lomba-420.webp 420w, ../img/alur-lomba.webp 720w" sizes="(max-width: 960px) calc(100vw - 36px), 45vw" width="720" height="405" decoding="async" loading="lazy" alt="Peserta berseru gembira saat berlomba dalam permainan tim di area terbuka" style="aspect-ratio:16/10;"></figure>
@@ -679,7 +752,7 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <article class="flip reveal" id="prog-0" data-prog="0">
           <div class="flip-inner">
             <div class="face front">
-              <div class="art-wrap"><svg class="art" viewBox="0 0 480 260" role="img" aria-label="Peta dengan rute dan lima pos pemberhentian untuk perlombaan tim" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="60" y="40" width="360" height="180" rx="14" fill="#0b2a36" stroke="#14a3b8" stroke-width="2"/><path d="M90 190 C 150 90, 200 230, 250 150 S 360 70, 400 110" stroke="#3fd0e0" stroke-width="3" stroke-dasharray="6 8"/><circle cx="90" cy="190" r="13" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><text x="90" y="194" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#3fd0e0" stroke="none">1</text><circle cx="180" cy="120" r="13" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><text x="180" y="124" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#3fd0e0" stroke="none">2</text><circle cx="250" cy="150" r="13" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><text x="250" y="154" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#3fd0e0" stroke="none">3</text><circle cx="330" cy="92" r="13" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><text x="330" y="96" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#3fd0e0" stroke="none">4</text><circle cx="400" cy="110" r="13" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><text x="400" y="114" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#3fd0e0" stroke="none">5</text><path d="M400 60 v-16 l14 5 -14 5" stroke="#f2c46d" stroke-width="2" fill="#f2c46d"/></g></svg></div>
+              <div class="art-wrap photo"><img src="../img/katalog/sig-0.webp" srcset="../img/katalog/sig-0-560.webp 560w, ../img/katalog/sig-0.webp 960w" sizes="(max-width: 560px) calc(100vw - 36px), (max-width: 860px) 45vw, (max-width: 1100px) 30vw, 300px" width="960" height="519" decoding="async" loading="lazy" alt="Tim membaca peta bersama di samping mobil offroad, dengan papan Explore, Collaborate, Win Together"></div>
               <h3>Amazing Race</h3>
               <p class="tagline">Explore • Collaborate • Win Together</p>
               <div class="meta"><p><strong>Durasi:</strong> 4–6 jam</p><p><strong>Tujuan:</strong> komunikasi, problem solving, teamwork, leadership</p></div>
@@ -687,9 +760,8 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
             </div>
             <div class="face back" id="prog-back-0" inert>
               <h3>Amazing Race</h3>
-              
               <p class="acts-h">Contoh aktivitas</p>
-              <ol class="acts"><li>QR Challenge</li><li>Puzzle Mission</li><li>Photo Challenge</li><li>Blind Navigation</li><li>Local Culture Challenge</li></ol>
+              <ol class="acts acts-ph"><li><img src="../img/katalog/act-0-0.webp" width="400" height="328" decoding="async" loading="lazy" alt=""><span>QR Challenge</span></li><li><img src="../img/katalog/act-0-1.webp" width="400" height="324" decoding="async" loading="lazy" alt=""><span>Puzzle Mission</span></li><li><img src="../img/katalog/act-0-2.webp" width="400" height="324" decoding="async" loading="lazy" alt=""><span>Photo Challenge</span></li><li><img src="../img/katalog/act-0-3.webp" width="400" height="321" decoding="async" loading="lazy" alt=""><span>Blind Navigation</span></li><li><img src="../img/katalog/act-0-4.webp" width="400" height="321" decoding="async" loading="lazy" alt=""><span>Local Culture Challenge</span></li></ol>
               <button class="flip-btn" type="button"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg>Kembali</button>
             </div>
           </div>
@@ -697,7 +769,7 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <article class="flip reveal" id="prog-1" data-prog="1">
           <div class="flip-inner">
             <div class="face front">
-              <div class="art-wrap"><svg class="art" viewBox="0 0 480 260" role="img" aria-label="Peta kota dengan jalur dan tanda X sebagai tujuan pencarian harta karun" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="60" y="40" width="360" height="180" rx="14" fill="#0b2a36" stroke="#14a3b8" stroke-width="2"/><line x1="120" y1="40" x2="120" y2="220" stroke="#9fc4cc" stroke-opacity="0.12"/><line x1="180" y1="40" x2="180" y2="220" stroke="#9fc4cc" stroke-opacity="0.12"/><line x1="240" y1="40" x2="240" y2="220" stroke="#9fc4cc" stroke-opacity="0.12"/><line x1="300" y1="40" x2="300" y2="220" stroke="#9fc4cc" stroke-opacity="0.12"/><line x1="360" y1="40" x2="360" y2="220" stroke="#9fc4cc" stroke-opacity="0.12"/><line x1="60" y1="80" x2="420" y2="80" stroke="#9fc4cc" stroke-opacity="0.12"/><line x1="60" y1="120" x2="420" y2="120" stroke="#9fc4cc" stroke-opacity="0.12"/><line x1="60" y1="160" x2="420" y2="160" stroke="#9fc4cc" stroke-opacity="0.12"/><line x1="60" y1="200" x2="420" y2="200" stroke="#9fc4cc" stroke-opacity="0.12"/><path d="M110 200 C 150 150, 190 210, 240 150 S 330 100, 360 90" stroke="#3fd0e0" stroke-width="2.5" stroke-dasharray="5 6"/><path d="M352 84 l16 16 M368 84 l-16 16" stroke="#f2c46d" stroke-width="3"/><path d="M250 70 c-10 0 -18 8 -18 18 c0 14 18 30 18 30 s18-16 18-30 c0-10-8-18-18-18z" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><circle cx="250" cy="88" r="5" fill="#3fd0e0" stroke="none"/></g></svg></div>
+              <div class="art-wrap photo"><img src="../img/katalog/sig-1.webp" srcset="../img/katalog/sig-1-560.webp 560w, ../img/katalog/sig-1.webp 960w" sizes="(max-width: 560px) calc(100vw - 36px), (max-width: 860px) 45vw, (max-width: 1100px) 30vw, 300px" width="960" height="518" decoding="async" loading="lazy" alt="Tim mengamati peta harta karun dengan kaca pembesar di malam hari"></div>
               <h3>Treasure Hunt</h3>
               <p class="tagline">The City Becomes Your Playground</p>
               <p class="konsep">Peserta menjelajah kota sambil menyelesaikan misi menggunakan aplikasi maupun petunjuk lokasi.</p>
@@ -705,9 +777,8 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
             </div>
             <div class="face back" id="prog-back-1" inert>
               <h3>Treasure Hunt</h3>
-              
               <p class="acts-h">Contoh aktivitas</p>
-              <ol class="acts"><li>GPS Challenge</li><li>Heritage Quiz</li><li>Hidden Object</li><li>Story Challenge</li><li>Creative Campaign</li></ol>
+              <ol class="acts acts-ph"><li><img src="../img/katalog/act-1-0.webp" width="400" height="409" decoding="async" loading="lazy" alt=""><span>GPS Challenge</span></li><li><img src="../img/katalog/act-1-1.webp" width="400" height="414" decoding="async" loading="lazy" alt=""><span>Heritage Quiz</span></li><li><img src="../img/katalog/act-1-2.webp" width="400" height="443" decoding="async" loading="lazy" alt=""><span>Hidden Object</span></li><li><img src="../img/katalog/act-1-3.webp" width="400" height="424" decoding="async" loading="lazy" alt=""><span>Story Challenge</span></li><li><img src="../img/katalog/act-1-4.webp" width="400" height="405" decoding="async" loading="lazy" alt=""><span>Creative Campaign</span></li></ol>
               <button class="flip-btn" type="button"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg>Kembali</button>
             </div>
           </div>
@@ -715,7 +786,7 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <article class="flip reveal" id="prog-2" data-prog="2">
           <div class="flip-inner">
             <div class="face front">
-              <div class="art-wrap"><svg class="art" viewBox="0 0 480 260" role="img" aria-label="Seseorang berjalan dengan egrang bambu dalam permainan tradisional" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="40" y1="236" x2="440" y2="236" stroke="#9fc4cc" stroke-opacity="0.35" stroke-width="2"/><line x1="205" y1="236" x2="205" y2="120" stroke="#f2c46d" stroke-width="6"/><line x1="275" y1="236" x2="275" y2="120" stroke="#f2c46d" stroke-width="6"/><circle cx="240" cy="62.0" r="16.0" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><rect x="214.0" y="84.0" width="52.0" height="70.0" rx="18.0" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><path d="M70 236 l10 -10 M410 236 l-10 -10" stroke="#9fc4cc" stroke-opacity="0.5"/><path d="M320 190 l40 0 M340 170 l20 0" stroke="#f2c46d" stroke-opacity="0.6" stroke-width="2"/></g></svg></div>
+              <div class="art-wrap photo"><img src="../img/katalog/sig-2.webp" srcset="../img/katalog/sig-2-560.webp 560w, ../img/katalog/sig-2.webp 960w" sizes="(max-width: 560px) calc(100vw - 36px), (max-width: 860px) 45vw, (max-width: 1100px) 30vw, 300px" width="960" height="519" decoding="async" loading="lazy" alt="Peserta bermain ring tos di lapangan berhias spanduk Perlombaan Desa"></div>
               <h3>Traditional Games</h3>
               <p class="tagline">Traditional Game, Modern Collaboration</p>
               <p class="konsep">Mengadaptasi konsep Perlombaan Desa yang menggabungkan permainan tradisional untuk membangun kerja sama tim.</p>
@@ -723,9 +794,8 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
             </div>
             <div class="face back" id="prog-back-2" inert>
               <h3>Traditional Games</h3>
-              
               <p class="acts-h">Contoh aktivitas</p>
-              <ol class="acts"><li>Bakiak</li><li>Egrang (bambu)</li><li>Galasin</li><li>Egrang batok kelapa</li><li>Gobak sodor</li><li>Panahan</li><li>Ring tos</li></ol>
+              <ol class="acts acts-ph"><li><img src="../img/katalog/act-2-0.webp" width="400" height="187" decoding="async" loading="lazy" alt=""><span>Bakiak</span></li><li><img src="../img/katalog/act-2-1.webp" width="400" height="188" decoding="async" loading="lazy" alt=""><span>Galasin</span></li><li><img src="../img/katalog/act-2-2.webp" width="400" height="188" decoding="async" loading="lazy" alt=""><span>Panahan</span></li><li><img src="../img/katalog/act-2-3.webp" width="400" height="189" decoding="async" loading="lazy" alt=""><span>Ring Tos</span></li><li><img src="../img/katalog/act-2-4.webp" width="400" height="140" decoding="async" loading="lazy" alt=""><span>Egrang (Bambu)</span></li><li><img src="../img/katalog/act-2-5.webp" width="400" height="166" decoding="async" loading="lazy" alt=""><span>Egrang Batok Kelapa</span></li><li><img src="../img/katalog/act-2-6.webp" width="400" height="137" decoding="async" loading="lazy" alt=""><span>Gobak Sodor</span></li></ol>
               <button class="flip-btn" type="button"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg>Kembali</button>
             </div>
           </div>
@@ -733,7 +803,7 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <article class="flip reveal" id="prog-3" data-prog="3">
           <div class="flip-inner">
             <div class="face front">
-              <div class="art-wrap"><svg class="art" viewBox="0 0 480 260" role="img" aria-label="Tiga orang saling terhubung dengan tali dalam permainan tim" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M140 150 L240 96 L340 150 Z" fill="none" stroke="#3fd0e0" stroke-width="2" stroke-dasharray="3 6"/><circle cx="140" cy="121.2" r="11.2" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><rect x="121.8" y="136.6" width="36.4" height="49.0" rx="12.6" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><circle cx="240" cy="71.2" r="11.2" fill="#0b2a36" stroke="#14a3b8" stroke-width="2"/><rect x="221.8" y="86.6" width="36.4" height="49.0" rx="12.6" fill="#0b2a36" stroke="#14a3b8" stroke-width="2"/><circle cx="340" cy="121.2" r="11.2" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><rect x="321.8" y="136.6" width="36.4" height="49.0" rx="12.6" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><circle cx="240" cy="200" r="16" fill="none" stroke="#f2c46d" stroke-width="3"/><circle cx="262" cy="200" r="16" fill="none" stroke="#f2c46d" stroke-width="3"/></g></svg></div>
+              <div class="art-wrap photo"><img src="../img/katalog/sig-3.webp" srcset="../img/katalog/sig-3-560.webp 560w, ../img/katalog/sig-3.webp 960w" sizes="(max-width: 560px) calc(100vw - 36px), (max-width: 860px) 45vw, (max-width: 1100px) 30vw, 300px" width="960" height="302" decoding="async" loading="lazy" alt="Peserta bermain bola besar di atas parasut warna-warni"></div>
               <h3>Fun Team Building</h3>
               <p class="tagline">Small Games. Big Impact.</p>
               
@@ -741,9 +811,8 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
             </div>
             <div class="face back" id="prog-back-3" inert>
               <h3>Fun Team Building</h3>
-              
               <p class="acts-h">Contoh aktivitas</p>
-              <ol class="acts"><li>Balloon Race</li><li>Giant Volleyball</li><li>Spider Web</li><li>Water Transfer</li><li>Human Knot</li><li>Caterpillar Race</li><li>Pipe Ball</li><li>Synergy Bridge</li></ol>
+              <ol class="acts acts-ph"><li><img src="../img/katalog/act-3-0.webp" width="400" height="352" decoding="async" loading="lazy" alt=""><span>Balloon Race</span></li><li><img src="../img/katalog/act-3-1.webp" width="400" height="352" decoding="async" loading="lazy" alt=""><span>Giant Volleyball</span></li><li><img src="../img/katalog/act-3-2.webp" width="400" height="353" decoding="async" loading="lazy" alt=""><span>Spider Web</span></li><li><img src="../img/katalog/act-3-3.webp" width="400" height="354" decoding="async" loading="lazy" alt=""><span>Water Transfer</span></li><li><img src="../img/katalog/act-3-4.webp" width="400" height="352" decoding="async" loading="lazy" alt=""><span>Human Knot</span></li><li><img src="../img/katalog/act-3-5.webp" width="400" height="351" decoding="async" loading="lazy" alt=""><span>Caterpillar Race</span></li><li><img src="../img/katalog/act-3-6.webp" width="400" height="352" decoding="async" loading="lazy" alt=""><span>Pipe Ball</span></li><li><img src="../img/katalog/act-3-7.webp" width="400" height="352" decoding="async" loading="lazy" alt=""><span>Synergy Bridge</span></li></ol>
               <button class="flip-btn" type="button"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg>Kembali</button>
             </div>
           </div>
@@ -751,7 +820,7 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <article class="flip reveal" id="prog-4" data-prog="4">
           <div class="flip-inner">
             <div class="face front">
-              <div class="art-wrap"><svg class="art" viewBox="0 0 480 260" role="img" aria-label="Lampu lalu lintas merah dan hijau di atas lapangan permainan" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="190" y="30" width="100" height="170" rx="18" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><circle cx="240" cy="70" r="20" fill="#e5695f" stroke="none"/><circle cx="240" cy="115" r="20" fill="#f2c46d" stroke="none" fill-opacity="0.4"/><circle cx="240" cy="160" r="20" fill="#3fd0e0" stroke="none" fill-opacity="0.4"/><line x1="40" y1="236" x2="440" y2="236" stroke="#9fc4cc" stroke-opacity="0.35" stroke-width="2"/><path d="M70 236 l60 -22 M410 236 l-60 -22" stroke="#9fc4cc" stroke-opacity="0.4" stroke-width="2"/><circle cx="360" cy="158.8" r="8.8" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><rect x="345.7" y="170.9" width="28.6" height="38.5" rx="9.9" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><circle cx="110" cy="168.8" r="8.8" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><rect x="95.7" y="180.9" width="28.6" height="38.5" rx="9.9" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/></g></svg></div>
+              <div class="art-wrap photo"><img src="../img/katalog/sig-4.webp" srcset="../img/katalog/sig-4-560.webp 560w, ../img/katalog/sig-4.webp 960w" sizes="(max-width: 560px) calc(100vw - 36px), (max-width: 860px) 45vw, (max-width: 1100px) 30vw, 300px" width="960" height="518" decoding="async" loading="lazy" alt="Peserta berseragam lapangan berlari dalam permainan Squid Game"></div>
               <h3>Squid Game</h3>
               <p class="tagline">Strategic Resilience • Risk Management • Coordination</p>
               <p class="konsep">Kompetisi individu diubah menjadi kompetisi berbasis tim. Estetika ikonik Squid Game dikemas profesional, aman, dan penuh keseruan.</p>
@@ -759,9 +828,8 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
             </div>
             <div class="face back" id="prog-back-4" inert>
               <h3>Squid Game</h3>
-              
               <p class="acts-h">Contoh aktivitas</p>
-              <ol class="acts"><li>Red Light, Green Light</li><li>Dalgona Candy Challenge</li><li>Marble Battle</li><li>Tug of War</li><li>Squid Game Finale</li></ol>
+              <ol class="acts acts-ph"><li><img src="../img/katalog/act-4-0.webp" width="400" height="170" decoding="async" loading="lazy" alt=""><span>Red Light, Green Light</span></li><li><img src="../img/katalog/act-4-1.webp" width="400" height="165" decoding="async" loading="lazy" alt=""><span>Dalgona Candy Challenge</span></li><li><img src="../img/katalog/act-4-2.webp" width="400" height="181" decoding="async" loading="lazy" alt=""><span>Marble Battle</span></li><li><img src="../img/katalog/act-4-3.webp" width="400" height="139" decoding="async" loading="lazy" alt=""><span>Tug of War</span></li><li><img src="../img/katalog/act-4-4.webp" width="400" height="111" decoding="async" loading="lazy" alt=""><span>Squid Game Finale</span></li></ol>
               <button class="flip-btn" type="button"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg>Kembali</button>
             </div>
           </div>
@@ -769,17 +837,16 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <article class="flip reveal" id="prog-5" data-prog="5">
           <div class="flip-inner">
             <div class="face front">
-              <div class="art-wrap"><svg class="art" viewBox="0 0 480 260" role="img" aria-label="Panci mengepul di atas kompor dengan piring dan sendok" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="40" y1="236" x2="440" y2="236" stroke="#9fc4cc" stroke-opacity="0.35" stroke-width="2"/><path d="M150 150 h140 v60 a40 40 0 0 1 -40 40 h-60 a40 40 0 0 1 -40 -40 z" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><path d="M130 150 h180" stroke="#3fd0e0" stroke-width="3"/><path d="M210 130 q-8 -12 0 -22 q8 -10 0 -22" stroke="#9fc4cc" stroke-opacity="0.6" stroke-width="2"/><path d="M240 130 q-8 -12 0 -22 q8 -10 0 -22" stroke="#9fc4cc" stroke-opacity="0.6" stroke-width="2"/><path d="M270 130 q-8 -12 0 -22 q8 -10 0 -22" stroke="#9fc4cc" stroke-opacity="0.6" stroke-width="2"/><ellipse cx="380" cy="230" rx="60" ry="10" fill="#0b2a36" stroke="#14a3b8" stroke-width="2"/><path d="M330 230 q50 -40 100 0" fill="none" stroke="#14a3b8" stroke-width="2"/><line x1="70" y1="120" x2="110" y2="220" stroke="#f2c46d" stroke-width="5"/><ellipse cx="66" cy="112" rx="14" ry="8" fill="#f2c46d" stroke="none"/></g></svg></div>
+              <div class="art-wrap photo"><img src="../img/katalog/sig-5.webp" srcset="../img/katalog/sig-5-560.webp 560w, ../img/katalog/sig-5.webp 960w" sizes="(max-width: 560px) calc(100vw - 36px), (max-width: 860px) 45vw, (max-width: 1100px) 30vw, 300px" width="960" height="520" decoding="async" loading="lazy" alt="Dua peserta bertopi koki menyiapkan hidangan di dapur outdoor"></div>
               <h3>Master Chef Challenge</h3>
               <p class="tagline">Culinary Teamwork • Time Pressure • Creative Problem Solving</p>
-              <p class="konsep">Kompetisi memasak individu diubah menjadi kompetisi berbasis tim di ruang terbuka. Estetika ikonik MasterChef dikemas profesional, aman, dan penuh keseruan.</p>
+              <p class="konsep">Kompetisi memasak individu diubah menjadi kompetisi berbasis tim di ruang terbuka. Estetika ikonik MasterChef (celemek, mystery box, dapur outdoor) dikemas profesional, aman, dan penuh keseruan.</p>
               <button class="flip-btn" type="button" aria-expanded="false" aria-controls="prog-back-5"><svg class="ic" aria-hidden="true"><use href="#i-flip"/></svg>Lihat aktivitas</button>
             </div>
             <div class="face back" id="prog-back-5" inert>
               <h3>Master Chef Challenge</h3>
-              
               <p class="acts-h">Contoh aktivitas</p>
-              <ol class="acts"><li>Mystery Box Challenge</li><li>Relay Cooking Race</li><li>Plating &amp; Presentation Battle</li><li>Blind Taste Test</li><li>Chef's Table Judging Finale</li></ol>
+              <ol class="acts acts-ph"><li><img src="../img/katalog/act-5-0.webp" width="400" height="197" decoding="async" loading="lazy" alt=""><span>Mystery Box Challenge</span></li><li><img src="../img/katalog/act-5-1.webp" width="400" height="189" decoding="async" loading="lazy" alt=""><span>Relay Cooking Race</span></li><li><img src="../img/katalog/act-5-2.webp" width="400" height="244" decoding="async" loading="lazy" alt=""><span>Plating &amp; Presentation Battle</span></li><li><img src="../img/katalog/act-5-3.webp" width="400" height="201" decoding="async" loading="lazy" alt=""><span>Blind Taste Test</span></li><li><img src="../img/katalog/act-5-4.webp" width="400" height="91" decoding="async" loading="lazy" alt=""><span>Chef's Table Judging Finale</span></li></ol>
               <button class="flip-btn" type="button"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg>Kembali</button>
             </div>
           </div>
@@ -787,17 +854,16 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <article class="flip reveal" id="prog-6" data-prog="6">
           <div class="flip-inner">
             <div class="face front">
-              <div class="art-wrap"><svg class="art" viewBox="0 0 480 260" role="img" aria-label="Sorotan lampu ke panggung dengan dua gelas minum dan satu orang di tengah" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M240 20 L140 236 L340 236 Z" fill="#f2c46d" fill-opacity="0.12" stroke="none"/><line x1="240" y1="20" x2="240" y2="40" stroke="#f2c46d" stroke-width="3"/><line x1="40" y1="236" x2="440" y2="236" stroke="#9fc4cc" stroke-opacity="0.35" stroke-width="2"/><path d="M180 236 q0 -40 20 -60 M300 236 q0 -40 -20 -60" stroke="#9fc4cc" stroke-opacity="0.2" stroke-width="2"/><path d="M150 170 l14 40 l-14 0 l14 0 M168 170 l-14 40" stroke="#3fd0e0" stroke-width="2"/><path d="M322 170 h28 l-6 36 h-16 z" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><line x1="336" y1="206" x2="336" y2="236" stroke="#3fd0e0" stroke-width="2"/><path d="M200 220 h80" stroke="#9fc4cc" stroke-opacity="0.5" stroke-width="2"/><path d="M170 210 h10 v8 h-10 z M300 200 h8 v8 h-8 z" fill="none" stroke="none"/><circle cx="240" cy="119.6" r="9.6" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><rect x="224.4" y="132.8" width="31.2" height="42.0" rx="10.8" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/></g></svg></div>
-              <h3>Gala Dinner</h3>
+              <div class="art-wrap photo"><img src="../img/katalog/sig-6.webp" srcset="../img/katalog/sig-6-560.webp 560w, ../img/katalog/sig-6.webp 960w" sizes="(max-width: 560px) calc(100vw - 36px), (max-width: 860px) 45vw, (max-width: 1100px) 30vw, 300px" width="960" height="431" decoding="async" loading="lazy" alt="Peserta berkostum bangsawan menerima penghargaan kostum terbaik"></div>
+              <h3>Gala Dinner: Thematic Costume</h3>
               <p class="tagline">Elegance • Immersive Experience • Celebration</p>
-              <p class="konsep">Malam penghargaan formal diubah menjadi perayaan tematik dengan dekorasi eksklusif dan dress code tematik yang glamor, profesional, dan berkesan. Bertema kostum, indoor.</p>
+              <p class="konsep">Malam penghargaan formal diubah menjadi perayaan tematik bertema kostum indoor. Dekorasi eksklusif dipadukan dengan dress code tematik yang glamor, profesional, dan berkesan.</p>
               <button class="flip-btn" type="button" aria-expanded="false" aria-controls="prog-back-6"><svg class="ic" aria-hidden="true"><use href="#i-flip"/></svg>Lihat aktivitas</button>
             </div>
             <div class="face back" id="prog-back-6" inert>
-              <h3>Gala Dinner</h3>
-              
+              <h3>Gala Dinner: Thematic Costume</h3>
               <p class="acts-h">Contoh aktivitas</p>
-              <ol class="acts"><li>Red Carpet Welcome &amp; Photo Booth</li><li>Best Costume Award</li><li>Themed Dinner Course &amp; Entertainment</li><li>Interactive Live Performance</li><li>Award Night Finale &amp; Toast</li></ol>
+              <ol class="acts acts-ph"><li><img src="../img/katalog/act-6-0.webp" width="400" height="175" decoding="async" loading="lazy" alt=""><span>Red Carpet Welcome &amp; Photo Booth</span></li><li><img src="../img/katalog/act-6-1.webp" width="400" height="173" decoding="async" loading="lazy" alt=""><span>Best Costume Award</span></li><li><img src="../img/katalog/act-6-2.webp" width="400" height="271" decoding="async" loading="lazy" alt=""><span>Themed Dinner Course &amp; Entertainment</span></li><li><img src="../img/katalog/act-6-3.webp" width="400" height="294" decoding="async" loading="lazy" alt=""><span>Interactive Live Performance</span></li><li><img src="../img/katalog/act-6-4.webp" width="400" height="277" decoding="async" loading="lazy" alt=""><span>Award Night Finale &amp; Toast</span></li></ol>
               <button class="flip-btn" type="button"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg>Kembali</button>
             </div>
           </div>
@@ -805,7 +871,7 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <article class="flip reveal" id="prog-7" data-prog="7">
           <div class="flip-inner">
             <div class="face front">
-              <div class="art-wrap"><svg class="art" viewBox="0 0 480 260" role="img" aria-label="Mobil VW klasik melintasi jalan berbukit dengan percikan cat dan perahu karet" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M40 150 L120 80 L170 120 L240 60 L330 140 L400 95 L440 130" stroke="#9fc4cc" stroke-opacity="0.45" stroke-width="2"/><path d="M40 236 H440" stroke="#9fc4cc" stroke-opacity="0.35" stroke-width="2"/><path d="M40 214 q30 -10 60 0 t60 0 t60 0" stroke="#14a3b8" stroke-width="3"/><path d="M58 206 h70 l-8 14 h-54 z" fill="#f2c46d" stroke="none"/><path d="M80 200 v-14 M104 200 v-14" stroke="#f2c46d" stroke-width="3"/><path d="M230 222 v-40 a14 14 0 0 1 14 -14 h86 a26 26 0 0 1 26 26 v28 z" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2.5"/><path d="M250 168 l18 -30 h52 l22 30" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2.5"/><path d="M262 166 l12 -22 h18 v22 z M300 166 v-22 h16 l14 22 z" fill="#3fd0e0" fill-opacity="0.18" stroke="#3fd0e0" stroke-width="1.5"/><circle cx="262" cy="224" r="15" fill="#0b2a36" stroke="#3fd0e0" stroke-width="3"/><circle cx="262" cy="224" r="5" fill="#3fd0e0" stroke="none"/><circle cx="334" cy="224" r="15" fill="#0b2a36" stroke="#3fd0e0" stroke-width="3"/><circle cx="334" cy="224" r="5" fill="#3fd0e0" stroke="none"/><circle cx="352" cy="190" r="4" fill="#f2c46d" stroke="none"/><circle cx="398" cy="58" r="13" fill="#e5695f" stroke="none"/><circle cx="416" cy="74" r="6" fill="#e5695f" stroke="none"/><circle cx="382" cy="76" r="4" fill="#e5695f" stroke="none"/><circle cx="150" cy="58" r="10" fill="#3fd0e0" stroke="none"/><circle cx="166" cy="48" r="4" fill="#3fd0e0" stroke="none"/><circle cx="138" cy="44" r="3" fill="#3fd0e0" stroke="none"/><circle cx="420" cy="180" r="8" fill="#f2c46d" stroke="none"/><circle cx="432" cy="168" r="3" fill="#f2c46d" stroke="none"/></g></svg></div>
+              <div class="art-wrap photo"><img src="../img/katalog/sig-7.webp" srcset="../img/katalog/sig-7-560.webp 560w, ../img/katalog/sig-7.webp 960w" sizes="(max-width: 560px) calc(100vw - 36px), (max-width: 860px) 45vw, (max-width: 1100px) 30vw, 300px" width="960" height="520" decoding="async" loading="lazy" alt="Iring-iringan mobil VW klasik berpelat NLO melintas di jalan kota"></div>
               <h3>Paint Ball, Offroad, Rafting &amp; VW Tour</h3>
               <p class="tagline">Strategic Resilience • Risk Management • Coordination</p>
               <p class="konsep">Menggabungkan keseruan aktivitas outdoor dengan pembelajaran teamwork, strategi, komunikasi, dan pengambilan keputusan.</p>
@@ -813,9 +879,8 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
             </div>
             <div class="face back" id="prog-back-7" inert>
               <h3>Paint Ball, Offroad, Rafting &amp; VW Tour</h3>
-              
               <p class="acts-h">Contoh aktivitas</p>
-              <ol class="acts"><li>Paint Ball</li><li>Offroad</li><li>Rafting</li><li>VW Tour</li></ol>
+              <ol class="acts acts-ph"><li><img src="../img/katalog/act-7-0.webp" width="400" height="120" decoding="async" loading="lazy" alt=""><span>Paint Ball</span></li><li><img src="../img/katalog/act-7-1.webp" width="400" height="119" decoding="async" loading="lazy" alt=""><span>Offroad</span></li><li><img src="../img/katalog/act-7-2.webp" width="400" height="123" decoding="async" loading="lazy" alt=""><span>Rafting</span></li><li><img src="../img/katalog/act-7-3.webp" width="400" height="122" decoding="async" loading="lazy" alt=""><span>VW Tour</span></li></ol>
               <button class="flip-btn" type="button"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg>Kembali</button>
             </div>
           </div>
@@ -827,14 +892,45 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <figure class="photo"><img data-cms-img="gathering.foto.sig-caterpillar" src="../img/sig-caterpillar.webp" srcset="../img/sig-caterpillar-420.webp 420w, ../img/sig-caterpillar.webp 533w" sizes="(max-width: 720px) calc(100vw - 36px), 31vw" width="533" height="531" decoding="async" loading="lazy" alt="Peserta duduk di atas wahana caterpillar race"><figcaption>Caterpillar Race</figcaption></figure>
       </div>
 
-      <div class="split" style="margin-top:96px;">
-        <div class="reveal">
-          <h2 style="font-size:clamp(1.7rem,3vw,2.4rem);">Final project</h2>
-          <p class="lead" style="margin-top:16px;color:#fff;font-weight:600;">Karena kemenangan sejati bukan milik satu tim, tetapi seluruh organisasi.</p>
-          <div class="chips" style="margin-top:28px;"><span>Bridge of Synergy</span><span>Giant Puzzle</span><span>Canvas Collaboration</span><span>Human Mosaic</span><span>Candle Guard</span><span>Company Logo Challenge</span></div>
+    </div>
+  </section>
+
+  <!-- Event production -->
+  <section class="section bg-ink2" id="event-production">
+    <div class="wrap">
+      <div class="split ep-head">
+        <div class="section-head reveal" style="margin-bottom:0;">
+          <span class="tag">Signature program</span>
+          <h2 data-cms="gathering.ep.judul">Event production.</h2>
+          <p class="ep-kicker">Backdrop • Lighting • Crew lengkap</p>
+          <p class="lead" data-cms="gathering.ep.lead">Solusi produksi acara yang lengkap, kreatif, dan profesional untuk memastikan setiap momen acara Anda berjalan sempurna.</p>
         </div>
-        <div class="art-wrap reveal d1"><svg class="art" viewBox="0 0 480 260" role="img" aria-label="Potongan puzzle raksasa yang disatukan bersama-sama, satu potongan bergerak ke tempatnya" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="40" y1="236" x2="440" y2="236" stroke="#9fc4cc" stroke-opacity="0.35" stroke-width="2"/><rect x="150" y="52" width="86" height="86" rx="10" fill="#0b2a36" stroke="#14a3b8" stroke-width="2"/><circle cx="193" cy="52" r="9" fill="#0b2a36" stroke="#14a3b8" stroke-width="2"/><circle cx="150" cy="95" r="9" fill="#0b2a36" stroke="#14a3b8" stroke-width="2"/><rect x="236" y="52" width="86" height="86" rx="10" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><circle cx="279" cy="52" r="9" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><circle cx="236" cy="95" r="9" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><rect x="150" y="138" width="86" height="86" rx="10" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><circle cx="193" cy="138" r="9" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><circle cx="150" cy="181" r="9" fill="#0b2a36" stroke="#3fd0e0" stroke-width="2"/><rect x="236" y="138" width="86" height="86" rx="10" fill="none" stroke="#9fc4cc" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="5 6"/><rect x="274" y="132" width="86" height="86" rx="10" fill="#0b2a36" stroke="#f2c46d" stroke-width="2"/><circle cx="317" cy="132" r="9" fill="#0b2a36" stroke="#f2c46d" stroke-width="2"/><circle cx="274" cy="175" r="9" fill="#0b2a36" stroke="#f2c46d" stroke-width="2"/><path d="M380 120 L346 156" stroke="#f2c46d" stroke-width="2" stroke-dasharray="3 6"/><line x1="86" y1="236" x2="86" y2="150" stroke="#3fd0e0" stroke-width="3"/><path d="M86 150 L124 162 L86 174 Z" fill="#3fd0e0" stroke="none"/></g></svg></div>
+        <figure class="photo reveal d1"><img src="../img/katalog/ep-hero.webp" srcset="../img/katalog/ep-hero-560.webp 560w, ../img/katalog/ep-hero.webp 960w" sizes="(max-width: 960px) calc(100vw - 36px), 45vw" width="960" height="839" decoding="async" loading="lazy" alt="Ballroom dengan panggung LED bertuliskan Welcome to Our Meaningful Learning Program"></figure>
       </div>
+      <div class="grid g4 ep-grid">
+        <div class="card ep-item reveal"><img src="../img/katalog/ep-0.webp" width="268" height="312" decoding="async" loading="lazy" alt="Rangka panggung dengan backdrop LED"><div><h3>Stage & backdrop production</h3><p>Pembuatan panggung, backdrop LED, photobooth, gate entrance, dekorasi, signage, dan elemen visual sesuai tema acara.</p></div></div>
+        <div class="card ep-item reveal d1"><img src="../img/katalog/ep-1.webp" width="226" height="312" decoding="async" loading="lazy" alt="Lampu sorot moving head"><div><h3>Lighting system</h3><p>Penataan lighting panggung dan ambience untuk menciptakan suasana yang hidup, dinamis, dan berkesan.</p></div></div>
+        <div class="card ep-item reveal d2"><img src="../img/katalog/ep-2.webp" width="251" height="312" decoding="async" loading="lazy" alt="Sepasang speaker panggung"><div><h3>Sound system</h3><p>Sistem audio profesional berkualitas tinggi untuk seminar, conference, konser, gathering, hingga acara berskala besar.</p></div></div>
+        <div class="card ep-item reveal d3"><img src="../img/katalog/ep-3.webp" width="286" height="312" decoding="async" loading="lazy" alt="Layar LED pada rangka truss"><div><h3>LED screen & multimedia</h3><p>LED videotron, projector, confidence monitor, playback presentation, live streaming, dan kebutuhan multimedia lainnya.</p></div></div>
+        <div class="card ep-item reveal"><img src="../img/katalog/ep-4.webp" width="273" height="311" decoding="async" loading="lazy" alt="Tumpukan hard case peralatan acara"><div><h3>Event equipment</h3><p>Penyediaan meja, kursi, tenda, rigging, flooring, barricade, genset, dan perlengkapan pendukung acara lainnya.</p></div></div>
+        <div class="card ep-item reveal d1"><img src="../img/katalog/ep-5.webp" width="211" height="311" decoding="async" loading="lazy" alt="Kru acara berkaus NLO"><div><h3>Professional event crew</h3><p>Tim produksi berpengalaman dan berdedikasi: PM, stage manager, operator, LO, runner, technical crew, dan lainnya.</p></div></div>
+        <div class="card ep-item reveal d2"><img src="../img/katalog/ep-6.webp" width="210" height="311" decoding="async" loading="lazy" alt="Papan klip berisi daftar periksa"><div><h3>Technical planning & coordination</h3><p>Survei lokasi, layout plan, technical meeting, rundown, instalasi, rehearsal, operasional acara, hingga dismantling.</p></div></div>
+        <div class="card ep-item reveal d3"><img src="../img/katalog/ep-7.webp" width="286" height="311" decoding="async" loading="lazy" alt="Kamera video profesional"><div><h3>Documentation support</h3><p>Layanan dokumentasi foto, video, live camera, dan live streaming untuk mengabadikan setiap momen penting acara.</p></div></div>
+      </div>
+      <h3 class="sub-h reveal">Keunggulan kami</h3>
+      <div class="keung-grid reveal"><div class="keung"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg></span><div><h3>One stop solution</h3><p>Semua kebutuhan produksi acara dalam satu koordinasi yang terintegrasi.</p></div></div><div class="keung"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></span><div><h3>Experienced team</h3><p>Didukung tim profesional yang berpengalaman menangani berbagai skala acara.</p></div></div><div class="keung"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></span><div><h3>Quality & safety</h3><p>Setiap proses dikerjakan dengan standar tinggi untuk memastikan kualitas dan keamanan acara.</p></div></div><div class="keung"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg></span><div><h3>Customized solution</h3><p>Konsep dan kebutuhan teknis disesuaikan dengan karakter acara dan anggaran Anda.</p></div></div></div>
+      <div class="format-row reveal" style="margin-top:28px;"><span class="lbl">Berbagai jenis acara:</span><div class="chips"><span>Corporate event</span><span>Seminar & conference</span><span>Product launching</span><span>Gathering</span><span>Awarding night</span><span>Exhibition</span><span>Concert</span><span>Festival</span><span>Dan lainnya</span></div></div>
+    </div>
+  </section>
+  <!-- Final project -->
+  <section class="section bg-deep" id="final-project">
+    <div class="wrap">
+      <figure class="photo fp-hero reveal"><img src="../img/katalog/fp-hero.webp" srcset="../img/katalog/fp-hero-560.webp 560w, ../img/katalog/fp-hero.webp 960w" sizes="(max-width: 1240px) calc(100vw - 36px), 1180px" width="960" height="487" decoding="async" loading="lazy" alt="Seluruh peserta berdiri melingkar dan saling merangkul di lapangan pada malam hari"></figure>
+      <div class="section-head reveal" style="margin-top:36px;">
+        <h2 data-cms="gathering.fp.judul">Final project.</h2>
+        <p class="lead" data-cms="gathering.fp.lead">Karena kemenangan sejati bukan milik satu tim, tetapi seluruh organisasi. Satu proyek penutup yang menyatukan semua tim di akhir acara.</p>
+      </div>
+      <div class="tile-grid t3"><figure class="tile reveal"><img src="../img/katalog/fp-0.webp" width="400" height="194" decoding="async" loading="lazy" alt="Peserta menyusun puzzle raksasa di atas rumput"><figcaption><strong>Giant Puzzle</strong></figcaption></figure><figure class="tile reveal d1"><img src="../img/katalog/fp-1.webp" width="400" height="176" decoding="async" loading="lazy" alt="Tim menyusun jembatan di lantai ballroom"><figcaption><strong>Bridge of Synergy</strong></figcaption></figure><figure class="tile reveal d2"><img src="../img/katalog/fp-2.webp" width="400" height="187" decoding="async" loading="lazy" alt="Peserta membentuk logo NLO dari papan putih dilihat dari atas"><figcaption><strong>Human Mosaic</strong></figcaption></figure><figure class="tile reveal"><img src="../img/katalog/fp-3.webp" width="400" height="192" decoding="async" loading="lazy" alt="Peserta melukis kanvas besar bersama"><figcaption><strong>Canvas Collaboration</strong></figcaption></figure><figure class="tile reveal d1"><img src="../img/katalog/fp-4.webp" width="400" height="271" decoding="async" loading="lazy" alt="Banner We Are One Procurement hasil tantangan logo perusahaan"><figcaption><strong>Company Logo Challenge</strong></figcaption></figure><figure class="tile reveal d2"><img src="../img/katalog/fp-5.webp" width="400" height="158" decoding="async" loading="lazy" alt="Tim menjaga nyala lilin di tengah lingkaran tangan"><figcaption><strong>Candle Guard</strong></figcaption></figure></div>
     </div>
   </section>
 
@@ -845,15 +941,10 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <h2 data-cms="gathering.hiburan.judul">Entertainment dan dokumentasi.</h2>
         <p class="lead" data-cms="gathering.hiburan.lead">Pilihan tambahan untuk menghidupkan acara Anda dan mengabadikan setiap momen berharga.</p>
       </div>
-      <div class="grid g3">
-        <div class="card ent-card reveal" style="background:var(--ink);"><img data-cms-img="gathering.foto.ent-dj" src="../img/ent-dj.webp" srcset="../img/ent-dj-420.webp 420w, ../img/ent-dj.webp 720w" sizes="(max-width: 720px) calc(100vw - 36px), 31vw" width="720" height="414" decoding="async" loading="lazy" alt="Tangan DJ di depan mixer dengan cahaya biru"><div class="body"><h3>DJ</h3></div></div>
-        <div class="card ent-card reveal d1" style="background:var(--ink);"><img data-cms-img="gathering.foto.ent-live-band" src="../img/ent-live-band.webp" srcset="../img/ent-live-band-420.webp 420w, ../img/ent-live-band.webp 720w" sizes="(max-width: 720px) calc(100vw - 36px), 31vw" width="720" height="480" decoding="async" loading="lazy" alt="Gitaris dan pemain keyboard tampil live"><div class="body"><h3>Live band</h3></div></div>
-        <div class="card ent-card reveal d2" style="background:var(--ink);"><img data-cms-img="gathering.foto.ent-stand-up" src="../img/ent-stand-up.webp" srcset="../img/ent-stand-up-420.webp 420w, ../img/ent-stand-up.webp 479w" sizes="(max-width: 720px) calc(100vw - 36px), 31vw" width="479" height="720" decoding="async" loading="lazy" alt="Pembawa acara stand up comedy di atas panggung"><div class="body"><h3>Stand up comedy</h3></div></div>
-      </div>
-      <h3 class="sub-h reveal">Pilihan hiburan lainnya</h3>
-      <div class="chips reveal"><span>Acoustic</span><span>Talent show</span><span>Employee awards</span><span>Door prize</span></div>
-      <h3 class="sub-h reveal" style="margin-top:56px;">Dokumentasi <span class="muted" style="font-weight:500;">(opsional)</span></h3>
-      <div class="chips reveal"><span>Drone</span><span>Photographer</span><span>Videographer</span><span>After movie</span><span>Highlight reels</span><span>Group photo</span></div>
+      <div class="tile-grid t4"><figure class="tile reveal"><img data-cms-img="gathering.foto.ent-live-band" src="../img/katalog/ent-0.webp" width="480" height="325" decoding="async" loading="lazy" alt="Band tampil di panggung dengan lampu sorot"><figcaption><strong>Live band</strong></figcaption></figure><figure class="tile reveal d1"><img data-cms-img="gathering.foto.ent-dj" src="../img/katalog/ent-1.webp" width="480" height="342" decoding="async" loading="lazy" alt="DJ memainkan mixer di depan layar logo NLO"><figcaption><strong>DJ</strong></figcaption></figure><figure class="tile reveal d2"><img src="../img/katalog/ent-2.webp" width="480" height="339" decoding="async" loading="lazy" alt="Penyanyi akustik bermain gitar dengan lampu hangat"><figcaption><strong>Acoustic</strong></figcaption></figure><figure class="tile reveal d3"><img src="../img/katalog/ent-3.webp" width="480" height="339" decoding="async" loading="lazy" alt="Peserta tampil bersama di panggung talent show"><figcaption><strong>Talent show</strong></figcaption></figure><figure class="tile reveal"><img data-cms-img="gathering.foto.ent-stand-up" src="../img/katalog/ent-4.webp" width="480" height="290" decoding="async" loading="lazy" alt="Komika tampil di depan penonton sambil memegang mikrofon"><figcaption><strong>Stand up comedy</strong></figcaption></figure><figure class="tile reveal d1"><img src="../img/katalog/ent-5.webp" width="480" height="318" decoding="async" loading="lazy" alt="Karyawan menerima piagam penghargaan di panggung"><figcaption><strong>Employee awards</strong></figcaption></figure><figure class="tile reveal d2"><img src="../img/katalog/ent-6.webp" width="480" height="319" decoding="async" loading="lazy" alt="Pemenang door prize menerima hadiah berpita merah"><figcaption><strong>Door prize</strong></figcaption></figure></div>
+      <h3 class="sub-h reveal" style="margin-top:64px;">Dokumentasi <span class="muted" style="font-weight:500;">(opsional)</span></h3>
+      <p class="lead reveal" style="margin-bottom:24px;">Mengabadikan setiap momen berharga.</p>
+      <div class="tile-grid t3"><figure class="tile reveal"><img src="../img/katalog/doc-0.webp" width="600" height="404" decoding="async" loading="lazy" alt="Drone terbang di atas area acara"><figcaption><strong>Drone</strong><span>Pengambilan gambar udara untuk perspektif terbaik.</span></figcaption></figure><figure class="tile reveal d1"><img src="../img/katalog/doc-1.webp" width="600" height="407" decoding="async" loading="lazy" alt="Fotografer memotret acara di depan panggung"><figcaption><strong>Photographer</strong><span>Mengabadikan momen penting dengan hasil foto berkualitas.</span></figcaption></figure><figure class="tile reveal d2"><img src="../img/katalog/doc-2.webp" width="600" height="393" decoding="async" loading="lazy" alt="Videografer merekam panggung dengan kamera video"><figcaption><strong>Videographer</strong><span>Merekam setiap momen berharga secara profesional.</span></figcaption></figure><figure class="tile reveal"><img src="../img/katalog/doc-3.webp" width="600" height="405" decoding="async" loading="lazy" alt="Panggung acara dengan logo NLO di hadapan penonton"><figcaption><strong>After movie</strong><span>Video rangkuman yang menceritakan keseluruhan acara secara sinematik.</span></figcaption></figure><figure class="tile reveal d1"><img src="../img/katalog/doc-4.webp" width="600" height="407" decoding="async" loading="lazy" alt="Ponsel merekam video vertikal acara"><figcaption><strong>Highlight reels</strong><span>Video singkat dan menarik untuk dibagikan di media sosial.</span></figcaption></figure><figure class="tile reveal d2"><img src="../img/katalog/doc-5.webp" width="600" height="394" decoding="async" loading="lazy" alt="Tiga peserta berpose di atas videobooth 360"><figcaption><strong>Videobooth 360</strong><span>Video 360 derajat interaktif untuk pengalaman yang seru dan berkesan.</span></figcaption></figure><figure class="tile reveal wide"><img src="../img/katalog/doc-6.webp" width="720" height="233" decoding="async" loading="lazy" alt="Peserta berfoto dengan properti di photobooth bertema NLO"><figcaption><strong>Photobooth custom</strong><span>Photobooth dengan desain custom sesuai tema acara untuk kenangan yang menyenangkan.</span></figcaption></figure></div>
     </div>
   </section>
 
@@ -880,7 +971,7 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <details><summary>Apakah program bisa disesuaikan dengan kebutuhan perusahaan?</summary><p>Bisa. Lewat <strong>customized experience</strong>, tema, lokasi, durasi, dan tujuan tim bisa diatur sesuai kebutuhan perusahaan Anda.</p></details>
         <details><summary>Berapa lama durasi Amazing Race?</summary><p>Sekitar <strong>4 sampai 6 jam</strong>, dengan tujuan melatih komunikasi, problem solving, teamwork, dan leadership.</p></details>
         <details><summary>Apakah gathering bisa dilengkapi sesi pembelajaran?</summary><p>Bisa. Setiap program dapat dilengkapi <strong>1 sesi seminar khusus</strong> bersama fasilitator atau trainer, serta <strong>game master debrief</strong> di lapangan setelah aktivitas selesai.</p></details>
-        <details><summary>Apakah dokumentasi sudah termasuk?</summary><p>Dokumentasi bersifat <strong>opsional</strong>. Pilihannya meliputi drone, photographer, videographer, after movie, highlight reels, dan group photo.</p></details>
+        <details><summary>Apakah dokumentasi sudah termasuk?</summary><p>Dokumentasi bersifat <strong>opsional</strong>. Pilihannya meliputi drone, photographer, videographer, after movie, highlight reels, videobooth 360, dan photobooth custom.</p></details>
         <details><summary>Bagaimana cara mulai merancang gathering?</summary><p>Hubungi <strong>Helga Yuliana</strong> di <span data-cms="kontak.telepon">+62 877-8101-8187</span> lewat telepon atau WhatsApp, lalu ceritakan tujuan dan jumlah peserta tim Anda.</p></details>
       </div>
     </div>
@@ -979,7 +1070,7 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
 
   // 3. kuis rancang gathering
   (function(){
-    var PROGS = [{"name": "Amazing Race", "tagline": "Explore • Collaborate • Win Together", "art": "<svg class=\"art\" viewBox=\"0 0 480 260\" role=\"img\" aria-label=\"Peta dengan rute dan lima pos pemberhentian untuk perlombaan tim\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"40\" width=\"360\" height=\"180\" rx=\"14\" fill=\"#0b2a36\" stroke=\"#14a3b8\" stroke-width=\"2\"/><path d=\"M90 190 C 150 90, 200 230, 250 150 S 360 70, 400 110\" stroke=\"#3fd0e0\" stroke-width=\"3\" stroke-dasharray=\"6 8\"/><circle cx=\"90\" cy=\"190\" r=\"13\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><text x=\"90\" y=\"194\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3fd0e0\" stroke=\"none\">1<\/text><circle cx=\"180\" cy=\"120\" r=\"13\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><text x=\"180\" y=\"124\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3fd0e0\" stroke=\"none\">2<\/text><circle cx=\"250\" cy=\"150\" r=\"13\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><text x=\"250\" y=\"154\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3fd0e0\" stroke=\"none\">3<\/text><circle cx=\"330\" cy=\"92\" r=\"13\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><text x=\"330\" y=\"96\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3fd0e0\" stroke=\"none\">4<\/text><circle cx=\"400\" cy=\"110\" r=\"13\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><text x=\"400\" y=\"114\" text-anchor=\"middle\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3fd0e0\" stroke=\"none\">5<\/text><path d=\"M400 60 v-16 l14 5 -14 5\" stroke=\"#f2c46d\" stroke-width=\"2\" fill=\"#f2c46d\"/><\/g><\/svg>"}, {"name": "Treasure Hunt", "tagline": "The City Becomes Your Playground", "art": "<svg class=\"art\" viewBox=\"0 0 480 260\" role=\"img\" aria-label=\"Peta kota dengan jalur dan tanda X sebagai tujuan pencarian harta karun\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"40\" width=\"360\" height=\"180\" rx=\"14\" fill=\"#0b2a36\" stroke=\"#14a3b8\" stroke-width=\"2\"/><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"220\" stroke=\"#9fc4cc\" stroke-opacity=\"0.12\"/><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"220\" stroke=\"#9fc4cc\" stroke-opacity=\"0.12\"/><line x1=\"240\" y1=\"40\" x2=\"240\" y2=\"220\" stroke=\"#9fc4cc\" stroke-opacity=\"0.12\"/><line x1=\"300\" y1=\"40\" x2=\"300\" y2=\"220\" stroke=\"#9fc4cc\" stroke-opacity=\"0.12\"/><line x1=\"360\" y1=\"40\" x2=\"360\" y2=\"220\" stroke=\"#9fc4cc\" stroke-opacity=\"0.12\"/><line x1=\"60\" y1=\"80\" x2=\"420\" y2=\"80\" stroke=\"#9fc4cc\" stroke-opacity=\"0.12\"/><line x1=\"60\" y1=\"120\" x2=\"420\" y2=\"120\" stroke=\"#9fc4cc\" stroke-opacity=\"0.12\"/><line x1=\"60\" y1=\"160\" x2=\"420\" y2=\"160\" stroke=\"#9fc4cc\" stroke-opacity=\"0.12\"/><line x1=\"60\" y1=\"200\" x2=\"420\" y2=\"200\" stroke=\"#9fc4cc\" stroke-opacity=\"0.12\"/><path d=\"M110 200 C 150 150, 190 210, 240 150 S 330 100, 360 90\" stroke=\"#3fd0e0\" stroke-width=\"2.5\" stroke-dasharray=\"5 6\"/><path d=\"M352 84 l16 16 M368 84 l-16 16\" stroke=\"#f2c46d\" stroke-width=\"3\"/><path d=\"M250 70 c-10 0 -18 8 -18 18 c0 14 18 30 18 30 s18-16 18-30 c0-10-8-18-18-18z\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"88\" r=\"5\" fill=\"#3fd0e0\" stroke=\"none\"/><\/g><\/svg>"}, {"name": "Traditional Games", "tagline": "Traditional Game, Modern Collaboration", "art": "<svg class=\"art\" viewBox=\"0 0 480 260\" role=\"img\" aria-label=\"Seseorang berjalan dengan egrang bambu dalam permainan tradisional\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"40\" y1=\"236\" x2=\"440\" y2=\"236\" stroke=\"#9fc4cc\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><line x1=\"205\" y1=\"236\" x2=\"205\" y2=\"120\" stroke=\"#f2c46d\" stroke-width=\"6\"/><line x1=\"275\" y1=\"236\" x2=\"275\" y2=\"120\" stroke=\"#f2c46d\" stroke-width=\"6\"/><circle cx=\"240\" cy=\"62.0\" r=\"16.0\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><rect x=\"214.0\" y=\"84.0\" width=\"52.0\" height=\"70.0\" rx=\"18.0\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><path d=\"M70 236 l10 -10 M410 236 l-10 -10\" stroke=\"#9fc4cc\" stroke-opacity=\"0.5\"/><path d=\"M320 190 l40 0 M340 170 l20 0\" stroke=\"#f2c46d\" stroke-opacity=\"0.6\" stroke-width=\"2\"/><\/g><\/svg>"}, {"name": "Fun Team Building", "tagline": "Small Games. Big Impact.", "art": "<svg class=\"art\" viewBox=\"0 0 480 260\" role=\"img\" aria-label=\"Tiga orang saling terhubung dengan tali dalam permainan tim\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M140 150 L240 96 L340 150 Z\" fill=\"none\" stroke=\"#3fd0e0\" stroke-width=\"2\" stroke-dasharray=\"3 6\"/><circle cx=\"140\" cy=\"121.2\" r=\"11.2\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><rect x=\"121.8\" y=\"136.6\" width=\"36.4\" height=\"49.0\" rx=\"12.6\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"71.2\" r=\"11.2\" fill=\"#0b2a36\" stroke=\"#14a3b8\" stroke-width=\"2\"/><rect x=\"221.8\" y=\"86.6\" width=\"36.4\" height=\"49.0\" rx=\"12.6\" fill=\"#0b2a36\" stroke=\"#14a3b8\" stroke-width=\"2\"/><circle cx=\"340\" cy=\"121.2\" r=\"11.2\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><rect x=\"321.8\" y=\"136.6\" width=\"36.4\" height=\"49.0\" rx=\"12.6\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"200\" r=\"16\" fill=\"none\" stroke=\"#f2c46d\" stroke-width=\"3\"/><circle cx=\"262\" cy=\"200\" r=\"16\" fill=\"none\" stroke=\"#f2c46d\" stroke-width=\"3\"/><\/g><\/svg>"}, {"name": "Squid Game", "tagline": "Strategic Resilience • Risk Management • Coordination", "art": "<svg class=\"art\" viewBox=\"0 0 480 260\" role=\"img\" aria-label=\"Lampu lalu lintas merah dan hijau di atas lapangan permainan\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"190\" y=\"30\" width=\"100\" height=\"170\" rx=\"18\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"70\" r=\"20\" fill=\"#e5695f\" stroke=\"none\"/><circle cx=\"240\" cy=\"115\" r=\"20\" fill=\"#f2c46d\" stroke=\"none\" fill-opacity=\"0.4\"/><circle cx=\"240\" cy=\"160\" r=\"20\" fill=\"#3fd0e0\" stroke=\"none\" fill-opacity=\"0.4\"/><line x1=\"40\" y1=\"236\" x2=\"440\" y2=\"236\" stroke=\"#9fc4cc\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><path d=\"M70 236 l60 -22 M410 236 l-60 -22\" stroke=\"#9fc4cc\" stroke-opacity=\"0.4\" stroke-width=\"2\"/><circle cx=\"360\" cy=\"158.8\" r=\"8.8\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><rect x=\"345.7\" y=\"170.9\" width=\"28.6\" height=\"38.5\" rx=\"9.9\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"168.8\" r=\"8.8\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><rect x=\"95.7\" y=\"180.9\" width=\"28.6\" height=\"38.5\" rx=\"9.9\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><\/g><\/svg>"}, {"name": "Master Chef Challenge", "tagline": "Culinary Teamwork • Time Pressure • Creative Problem Solving", "art": "<svg class=\"art\" viewBox=\"0 0 480 260\" role=\"img\" aria-label=\"Panci mengepul di atas kompor dengan piring dan sendok\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"40\" y1=\"236\" x2=\"440\" y2=\"236\" stroke=\"#9fc4cc\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><path d=\"M150 150 h140 v60 a40 40 0 0 1 -40 40 h-60 a40 40 0 0 1 -40 -40 z\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><path d=\"M130 150 h180\" stroke=\"#3fd0e0\" stroke-width=\"3\"/><path d=\"M210 130 q-8 -12 0 -22 q8 -10 0 -22\" stroke=\"#9fc4cc\" stroke-opacity=\"0.6\" stroke-width=\"2\"/><path d=\"M240 130 q-8 -12 0 -22 q8 -10 0 -22\" stroke=\"#9fc4cc\" stroke-opacity=\"0.6\" stroke-width=\"2\"/><path d=\"M270 130 q-8 -12 0 -22 q8 -10 0 -22\" stroke=\"#9fc4cc\" stroke-opacity=\"0.6\" stroke-width=\"2\"/><ellipse cx=\"380\" cy=\"230\" rx=\"60\" ry=\"10\" fill=\"#0b2a36\" stroke=\"#14a3b8\" stroke-width=\"2\"/><path d=\"M330 230 q50 -40 100 0\" fill=\"none\" stroke=\"#14a3b8\" stroke-width=\"2\"/><line x1=\"70\" y1=\"120\" x2=\"110\" y2=\"220\" stroke=\"#f2c46d\" stroke-width=\"5\"/><ellipse cx=\"66\" cy=\"112\" rx=\"14\" ry=\"8\" fill=\"#f2c46d\" stroke=\"none\"/><\/g><\/svg>"}, {"name": "Gala Dinner", "tagline": "Elegance • Immersive Experience • Celebration", "art": "<svg class=\"art\" viewBox=\"0 0 480 260\" role=\"img\" aria-label=\"Sorotan lampu ke panggung dengan dua gelas minum dan satu orang di tengah\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M240 20 L140 236 L340 236 Z\" fill=\"#f2c46d\" fill-opacity=\"0.12\" stroke=\"none\"/><line x1=\"240\" y1=\"20\" x2=\"240\" y2=\"40\" stroke=\"#f2c46d\" stroke-width=\"3\"/><line x1=\"40\" y1=\"236\" x2=\"440\" y2=\"236\" stroke=\"#9fc4cc\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><path d=\"M180 236 q0 -40 20 -60 M300 236 q0 -40 -20 -60\" stroke=\"#9fc4cc\" stroke-opacity=\"0.2\" stroke-width=\"2\"/><path d=\"M150 170 l14 40 l-14 0 l14 0 M168 170 l-14 40\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><path d=\"M322 170 h28 l-6 36 h-16 z\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><line x1=\"336\" y1=\"206\" x2=\"336\" y2=\"236\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><path d=\"M200 220 h80\" stroke=\"#9fc4cc\" stroke-opacity=\"0.5\" stroke-width=\"2\"/><path d=\"M170 210 h10 v8 h-10 z M300 200 h8 v8 h-8 z\" fill=\"none\" stroke=\"none\"/><circle cx=\"240\" cy=\"119.6\" r=\"9.6\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><rect x=\"224.4\" y=\"132.8\" width=\"31.2\" height=\"42.0\" rx=\"10.8\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2\"/><\/g><\/svg>"}, {"name": "Paint Ball, Offroad, Rafting & VW Tour", "tagline": "Strategic Resilience • Risk Management • Coordination", "art": "<svg class=\"art\" viewBox=\"0 0 480 260\" role=\"img\" aria-label=\"Mobil VW klasik melintasi jalan berbukit dengan percikan cat dan perahu karet\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40 150 L120 80 L170 120 L240 60 L330 140 L400 95 L440 130\" stroke=\"#9fc4cc\" stroke-opacity=\"0.45\" stroke-width=\"2\"/><path d=\"M40 236 H440\" stroke=\"#9fc4cc\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><path d=\"M40 214 q30 -10 60 0 t60 0 t60 0\" stroke=\"#14a3b8\" stroke-width=\"3\"/><path d=\"M58 206 h70 l-8 14 h-54 z\" fill=\"#f2c46d\" stroke=\"none\"/><path d=\"M80 200 v-14 M104 200 v-14\" stroke=\"#f2c46d\" stroke-width=\"3\"/><path d=\"M230 222 v-40 a14 14 0 0 1 14 -14 h86 a26 26 0 0 1 26 26 v28 z\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2.5\"/><path d=\"M250 168 l18 -30 h52 l22 30\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"2.5\"/><path d=\"M262 166 l12 -22 h18 v22 z M300 166 v-22 h16 l14 22 z\" fill=\"#3fd0e0\" fill-opacity=\"0.18\" stroke=\"#3fd0e0\" stroke-width=\"1.5\"/><circle cx=\"262\" cy=\"224\" r=\"15\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"3\"/><circle cx=\"262\" cy=\"224\" r=\"5\" fill=\"#3fd0e0\" stroke=\"none\"/><circle cx=\"334\" cy=\"224\" r=\"15\" fill=\"#0b2a36\" stroke=\"#3fd0e0\" stroke-width=\"3\"/><circle cx=\"334\" cy=\"224\" r=\"5\" fill=\"#3fd0e0\" stroke=\"none\"/><circle cx=\"352\" cy=\"190\" r=\"4\" fill=\"#f2c46d\" stroke=\"none\"/><circle cx=\"398\" cy=\"58\" r=\"13\" fill=\"#e5695f\" stroke=\"none\"/><circle cx=\"416\" cy=\"74\" r=\"6\" fill=\"#e5695f\" stroke=\"none\"/><circle cx=\"382\" cy=\"76\" r=\"4\" fill=\"#e5695f\" stroke=\"none\"/><circle cx=\"150\" cy=\"58\" r=\"10\" fill=\"#3fd0e0\" stroke=\"none\"/><circle cx=\"166\" cy=\"48\" r=\"4\" fill=\"#3fd0e0\" stroke=\"none\"/><circle cx=\"138\" cy=\"44\" r=\"3\" fill=\"#3fd0e0\" stroke=\"none\"/><circle cx=\"420\" cy=\"180\" r=\"8\" fill=\"#f2c46d\" stroke=\"none\"/><circle cx=\"432\" cy=\"168\" r=\"3\" fill=\"#f2c46d\" stroke=\"none\"/><\/g><\/svg>"}];
+    var PROGS = [{"name": "Amazing Race", "tagline": "Explore • Collaborate • Win Together", "art": "<img src=\"../img/katalog/sig-0.webp\" srcset=\"../img/katalog/sig-0-560.webp 560w, ../img/katalog/sig-0.webp 960w\" sizes=\"(max-width: 860px) 320px, 240px\" width=\"960\" height=\"519\" decoding=\"async\" loading=\"lazy\" alt=\"Tim membaca peta bersama di samping mobil offroad, dengan papan Explore, Collaborate, Win Together\">"}, {"name": "Treasure Hunt", "tagline": "The City Becomes Your Playground", "art": "<img src=\"../img/katalog/sig-1.webp\" srcset=\"../img/katalog/sig-1-560.webp 560w, ../img/katalog/sig-1.webp 960w\" sizes=\"(max-width: 860px) 320px, 240px\" width=\"960\" height=\"518\" decoding=\"async\" loading=\"lazy\" alt=\"Tim mengamati peta harta karun dengan kaca pembesar di malam hari\">"}, {"name": "Traditional Games", "tagline": "Traditional Game, Modern Collaboration", "art": "<img src=\"../img/katalog/sig-2.webp\" srcset=\"../img/katalog/sig-2-560.webp 560w, ../img/katalog/sig-2.webp 960w\" sizes=\"(max-width: 860px) 320px, 240px\" width=\"960\" height=\"519\" decoding=\"async\" loading=\"lazy\" alt=\"Peserta bermain ring tos di lapangan berhias spanduk Perlombaan Desa\">"}, {"name": "Fun Team Building", "tagline": "Small Games. Big Impact.", "art": "<img src=\"../img/katalog/sig-3.webp\" srcset=\"../img/katalog/sig-3-560.webp 560w, ../img/katalog/sig-3.webp 960w\" sizes=\"(max-width: 860px) 320px, 240px\" width=\"960\" height=\"302\" decoding=\"async\" loading=\"lazy\" alt=\"Peserta bermain bola besar di atas parasut warna-warni\">"}, {"name": "Squid Game", "tagline": "Strategic Resilience • Risk Management • Coordination", "art": "<img src=\"../img/katalog/sig-4.webp\" srcset=\"../img/katalog/sig-4-560.webp 560w, ../img/katalog/sig-4.webp 960w\" sizes=\"(max-width: 860px) 320px, 240px\" width=\"960\" height=\"518\" decoding=\"async\" loading=\"lazy\" alt=\"Peserta berseragam lapangan berlari dalam permainan Squid Game\">"}, {"name": "Master Chef Challenge", "tagline": "Culinary Teamwork • Time Pressure • Creative Problem Solving", "art": "<img src=\"../img/katalog/sig-5.webp\" srcset=\"../img/katalog/sig-5-560.webp 560w, ../img/katalog/sig-5.webp 960w\" sizes=\"(max-width: 860px) 320px, 240px\" width=\"960\" height=\"520\" decoding=\"async\" loading=\"lazy\" alt=\"Dua peserta bertopi koki menyiapkan hidangan di dapur outdoor\">"}, {"name": "Gala Dinner", "tagline": "Elegance • Immersive Experience • Celebration", "art": "<img src=\"../img/katalog/sig-6.webp\" srcset=\"../img/katalog/sig-6-560.webp 560w, ../img/katalog/sig-6.webp 960w\" sizes=\"(max-width: 860px) 320px, 240px\" width=\"960\" height=\"431\" decoding=\"async\" loading=\"lazy\" alt=\"Peserta berkostum bangsawan menerima penghargaan kostum terbaik\">"}, {"name": "Paint Ball, Offroad, Rafting & VW Tour", "tagline": "Strategic Resilience • Risk Management • Coordination", "art": "<img src=\"../img/katalog/sig-7.webp\" srcset=\"../img/katalog/sig-7-560.webp 560w, ../img/katalog/sig-7.webp 960w\" sizes=\"(max-width: 860px) 320px, 240px\" width=\"960\" height=\"520\" decoding=\"async\" loading=\"lazy\" alt=\"Iring-iringan mobil VW klasik berpelat NLO melintas di jalan kota\">"}];
     var REASON = [
       "Melatih komunikasi, problem solving, teamwork, dan leadership dalam 4 sampai 6 jam. Khusus outdoor.",
       "Tim menjelajah kota sambil menyelesaikan misi lewat aplikasi maupun petunjuk lokasi.",

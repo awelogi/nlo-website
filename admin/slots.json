@@ -377,6 +377,38 @@
    "multiline": true
   },
   {
+   "key": "gathering.ep.judul",
+   "page": "gathering",
+   "group": "Event production",
+   "label": "Judul",
+   "default": "Event production.",
+   "multiline": false
+  },
+  {
+   "key": "gathering.ep.lead",
+   "page": "gathering",
+   "group": "Event production",
+   "label": "Paragraf pembuka",
+   "default": "Solusi produksi acara yang lengkap, kreatif, dan profesional untuk memastikan setiap momen acara Anda berjalan sempurna.",
+   "multiline": true
+  },
+  {
+   "key": "gathering.fp.judul",
+   "page": "gathering",
+   "group": "Final project",
+   "label": "Judul",
+   "default": "Final project.",
+   "multiline": false
+  },
+  {
+   "key": "gathering.fp.lead",
+   "page": "gathering",
+   "group": "Final project",
+   "label": "Paragraf pembuka",
+   "default": "Karena kemenangan sejati bukan milik satu tim, tetapi seluruh organisasi. Satu proyek penutup yang menyatukan semua tim di akhir acara.",
+   "multiline": true
+  },
+  {
    "key": "kontak.pic",
    "page": "kontak",
    "group": "Kontak",
@@ -424,20 +456,20 @@
   },
   {
    "key": "gathering.foto.hero-team-building",
-   "default": "img/hero-team-building.webp",
-   "alt": "Peserta bermain permainan tim di dalam ruangan, dengan panggung bertuliskan Team Building",
+   "default": "img/katalog/hero-cover.webp",
+   "alt": "Gathering: foto utama hero",
    "page": "gathering"
   },
   {
    "key": "gathering.foto.hero-bola-besar",
-   "default": "img/hero-bola-besar.webp",
-   "alt": "Peserta bermain bola besar di lapangan outdoor",
+   "default": "img/katalog/hero-filosofi.webp",
+   "alt": "Gathering: foto hero kecil kiri",
    "page": "gathering"
   },
   {
    "key": "gathering.foto.hero-human-knot",
-   "default": "img/hero-human-knot.webp",
-   "alt": "Tim membentuk human knot dengan saling menggenggam tangan",
+   "default": "img/katalog/sig-0.webp",
+   "alt": "Gathering: foto hero kecil kanan",
    "page": "gathering"
   },
   {
@@ -466,19 +498,19 @@
   },
   {
    "key": "gathering.foto.ent-dj",
-   "default": "img/ent-dj.webp",
+   "default": "img/katalog/ent-1.webp",
    "alt": "Tangan DJ di depan mixer dengan cahaya biru",
    "page": "gathering"
   },
   {
    "key": "gathering.foto.ent-live-band",
-   "default": "img/ent-live-band.webp",
+   "default": "img/katalog/ent-0.webp",
    "alt": "Gitaris dan pemain keyboard tampil live",
    "page": "gathering"
   },
   {
    "key": "gathering.foto.ent-stand-up",
-   "default": "img/ent-stand-up.webp",
+   "default": "img/katalog/ent-4.webp",
    "alt": "Pembawa acara stand up comedy di atas panggung",
    "page": "gathering"
   }
