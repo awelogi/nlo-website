@@ -393,6 +393,12 @@
    "page": "home"
   },
   {
+   "key": "home.foto.training",
+   "default": "img/svc-training.webp",
+   "alt": "Beranda: foto kartu layanan Training & Development",
+   "page": "home"
+  },
+  {
    "key": "gathering.foto.hero-team-building",
    "default": "img/hero-team-building.webp",
    "alt": "Peserta bermain permainan tim di dalam ruangan, dengan panggung bertuliskan Team Building",
