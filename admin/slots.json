@@ -399,6 +399,18 @@
    "page": "home"
   },
   {
+   "key": "home.foto.riset",
+   "default": "img/svc-riset.webp",
+   "alt": "Beranda: foto kartu layanan Research & Assessment",
+   "page": "home"
+  },
+  {
+   "key": "home.foto.mystery",
+   "default": "img/riset-mystery.webp",
+   "alt": "Beranda: foto Mystery Shopper di bagian riset",
+   "page": "home"
+  },
+  {
    "key": "home.foto.gathering",
    "default": "img/svc-gathering-outdoor.webp",
    "alt": "Beranda: foto kartu layanan Employee Gathering",
