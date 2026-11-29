@@ -400,7 +400,7 @@
   },
   {
    "key": "home.foto.gathering",
-   "default": "img/svc-gathering.webp",
+   "default": "img/svc-gathering-outdoor.webp",
    "alt": "Beranda: foto kartu layanan Employee Gathering",
    "page": "home"
   },
