@@ -186,7 +186,7 @@ footer.site-foot { border-top: 1px solid var(--line); padding: 64px 0 calc(36px 
 .hero { position: relative; padding: clamp(48px, 7vw, 92px) 0 clamp(56px, 7vw, 96px); overflow: hidden; }
 .hero::before { content: ""; position: absolute; right: -10%; top: -35%; width: min(900px, 80vw); aspect-ratio: 1; background: radial-gradient(closest-side, rgba(20,163,184,.26), transparent 70%); pointer-events: none; }
 .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
-.back { display: inline-flex; margin-bottom: 28px; font-weight: 600; font-size: .94rem; }
+.back-link { display: inline-flex; margin-bottom: 28px; font-weight: 600; font-size: .94rem; }
 .hero .sub { margin-top: 18px; font-size: clamp(1.1rem, 1.8vw, 1.35rem); font-weight: 700; color: var(--glow); }
 .hero blockquote { margin: 26px 0 0; color: var(--mist); max-width: 46ch; font-size: 1.05rem; padding-left: 18px; border-left: 3px solid var(--glow); }
 .collage { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
@@ -197,7 +197,10 @@ footer.site-foot { border-top: 1px solid var(--line); padding: 64px 0 calc(36px 
 .subnav { position: sticky; top: calc(72px + env(safe-area-inset-top, 0px)); z-index: 50; background: rgba(8,28,38,.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
 .subnav .wrap { display: flex; gap: 6px; overflow-x: auto; padding: 10px 0; scrollbar-width: none; }
 .subnav .wrap::-webkit-scrollbar { display: none; }
-.subnav a { flex-shrink: 0; padding: 8px 16px; border-radius: 999px; color: var(--mist); font-size: .9rem; font-weight: 600; border: 1px solid transparent; }
+.subnav .wrap.fade-r { -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); }
+.subnav .wrap.fade-l { -webkit-mask-image: linear-gradient(90deg, transparent, #000 15%); mask-image: linear-gradient(90deg, transparent, #000 15%); }
+.subnav .wrap.fade-l.fade-r { -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.subnav a { flex-shrink: 0; padding: 8px 13px; border-radius: 999px; color: var(--mist); font-size: .9rem; font-weight: 600; border: 1px solid transparent; }
 .subnav a:hover { color: #fff; text-decoration: none; background: rgba(255,255,255,.05); }
 .subnav a[aria-current] { color: var(--ink); background: var(--glow); }
 
@@ -353,7 +356,7 @@ img[loading="lazy"] { background: var(--deep); }
 .face .art { max-height: 140px; }
 .face h3 { font-size: 1.12rem; line-height: 1.3; }
 .front .tagline { margin-top: 6px; color: var(--glow); font-weight: 600; font-size: .86rem; line-height: 1.45; }
-.back { transform: rotateY(180deg); background: linear-gradient(160deg, #0f3b4b, #08202b); border-color: rgba(63,208,224,.45); }
+.face.back { transform: rotateY(180deg); background: linear-gradient(160deg, #0f3b4b, #08202b); border-color: rgba(63,208,224,.45); }
 .face .konsep { margin-top: 10px; color: var(--mist); font-size: .9rem; line-height: 1.55; }
 .face .meta { margin-top: 10px; font-size: .88rem; line-height: 1.5; color: var(--text); }
 .face .meta strong { color: #fff; }
@@ -363,7 +366,7 @@ img[loading="lazy"] { background: var(--deep); }
 .acts li::before { content: counter(a, decimal-leading-zero); position: absolute; left: 0; top: 7px; color: var(--glow); font-size: .76rem; font-weight: 800; }
 .flip-btn { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 999px; border: 1px solid var(--line2); background: rgba(6,20,28,.5); color: #fff; font: inherit; font-size: .86rem; font-weight: 700; cursor: pointer; }
 .front .flip-btn { margin-top: auto; } .front .flip-btn { margin-top: auto; } .front > :nth-last-child(2) { margin-bottom: 16px; }
-.back .flip-btn { margin-top: 14px; }
+.face.back .flip-btn { margin-top: 14px; }
 .flip-btn:hover { border-color: var(--glow); }
 .flip-btn .ic { width: 16px; height: 16px; }
 .flip.pulse .flip-inner { animation: pulse 1.4s ease-out; border-radius: 18px; }
@@ -564,7 +567,7 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <a class="back" href="../">&larr; Kembali ke beranda</a>
+        <a class="back-link" href="../">&larr; Kembali ke beranda</a>
         <h1 data-cms="gathering.hero.judul">The Art of Gathering</h1>
         <p class="sub" data-cms="gathering.hero.sub">Beyond Gathering, Creating Meaningful Experiences</p>
         <blockquote data-cms="gathering.hero.kutipan">Karena tim hebat tidak hanya dibangun di ruang meeting, tetapi melalui pengalaman yang mereka jalani bersama.</blockquote>
@@ -585,18 +588,18 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
   <span id="konten"></span>
   <nav class="subnav" aria-label="Bagian halaman">
     <div class="wrap">
-      <a href="#mengapa">Mengapa penting</a>
+      <a href="#mengapa">Mengapa</a>
       <a href="#pengalaman">Pengalaman</a>
       <a href="#nilai">Nilai tambah</a>
       <a href="#solusi">Solusi</a>
-      <a href="#alur">Alur program</a>
+      <a href="#alur">Alur</a>
       <a href="#rancang">Rancang</a>
-      <a href="#signature">Signature program</a>
-      <a href="#event-production">Event production</a>
+      <a href="#signature">Program</a>
+      <a href="#event-production">Event</a>
       <a href="#final-project">Final project</a>
-      <a href="#hiburan">Hiburan &amp; dokumentasi</a>
+      <a href="#hiburan">Hiburan</a>
       <a href="#galeri" hidden>Galeri</a>
-      <a href="#faq">Tanya jawab</a>
+      <a href="#faq">FAQ</a>
     </div>
   </nav>
 
@@ -1176,6 +1179,12 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
     render(false);
   })();
 
+  (function(){
+    var sw = document.querySelector(".subnav .wrap"); if (!sw) return;
+    function edge(){ var max = sw.scrollWidth - sw.clientWidth; sw.classList.toggle("fade-l", sw.scrollLeft > 4); sw.classList.toggle("fade-r", sw.scrollLeft < max - 4); }
+    sw.addEventListener("scroll", edge, { passive: true }); window.addEventListener("resize", edge); edge();
+  })();
+
   var menuBtn = document.querySelector(".menu-btn"), menu = document.getElementById("menu");
   menuBtn.addEventListener("click", function(){ var o = menu.classList.toggle("open"); menuBtn.setAttribute("aria-expanded", String(o)); });
   menu.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", function(){ menu.classList.remove("open"); menuBtn.setAttribute("aria-expanded","false"); }); });
@@ -1195,7 +1204,7 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
       if (e.isIntersecting && links[e.target.id]) {
         Object.keys(links).forEach(function(k){ links[k].removeAttribute("aria-current"); });
         var a = links[e.target.id]; a.setAttribute("aria-current", "true");
-        var box = a.parentNode; if (box.scrollWidth > box.clientWidth) { box.scrollLeft = a.offsetLeft - 24; }
+        var box = a.parentNode; if (box.scrollWidth > box.clientWidth) { var ar = a.getBoundingClientRect(), br = box.getBoundingClientRect(); box.scrollLeft += (ar.left - br.left) - (br.width - ar.width) / 2; }
       }
     }); }, { rootMargin: "-45% 0px -50% 0px" });
     Object.keys(links).forEach(function(id){ var s = document.getElementById(id); if (s) io.observe(s); });
