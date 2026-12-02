@@ -441,18 +441,16 @@ img[loading="lazy"] { background: var(--deep); }
 
 
 /* ---- klien ---- */
-.logo-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
-.logo-tile.with-name { grid-column: span 2; }
-@media (max-width: 1100px) { .logo-grid { grid-template-columns: repeat(3, 1fr); } .logo-tile.with-name { grid-column: 1 / -1; } }
-.logo-tile { display: flex; align-items: center; justify-content: center; height: 160px; padding: 16px 22px; border-radius: 18px; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,.18); transition: transform .3s ease; }
+.logo-grid { --cols: 4; --gap: 18px; list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--gap); }
+.logo-tile { flex: 0 0 calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols)); display: flex; align-items: center; justify-content: center; height: 160px; padding: 16px 22px; border-radius: 18px; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,.18); transition: transform .3s ease; }
 .logo-tile:hover { transform: translateY(-3px); }
 .logo-tile img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
-.logo-tile.with-name { gap: 14px; }
-.logo-tile.with-name img { height: 100%; max-width: 44%; }
-.logo-name { color: #3f5f2e; font-size: 1.02rem; font-weight: 700; line-height: 1.2; }
-.logo-name strong { display: block; color: #8a5a32; font-size: 1.35rem; font-weight: 800; letter-spacing: .02em; }
-@media (max-width: 860px) { .logo-tile.with-name { gap: 10px; } .logo-name { font-size: .82rem; } .logo-name strong { font-size: 1.05rem; } }
-@media (max-width: 860px) { .logo-tile.with-name { grid-column: 1 / -1; } .logo-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } .logo-tile { height: 120px; padding: 16px 18px; } }
+.logo-tile.with-name { gap: 12px; }
+.logo-tile.with-name img { height: 100%; max-width: 46%; }
+.logo-name { color: #3f5f2e; font-size: .98rem; font-weight: 700; line-height: 1.2; }
+.logo-name strong { display: block; color: #8a5a32; font-size: 1.3rem; font-weight: 800; letter-spacing: .02em; }
+@media (max-width: 1100px) { .logo-grid { --cols: 3; } }
+@media (max-width: 860px) { .logo-grid { --cols: 2; --gap: 12px; } .logo-tile { height: 120px; padding: 14px 16px; } .logo-tile.with-name { gap: 8px; } .logo-name { font-size: .8rem; } .logo-name strong { font-size: 1rem; } }
 /* ---- galeri ---- */
 .gal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
 .gal-item { margin: 0; cursor: zoom-in; border-radius: 16px; overflow: hidden; border: 1px solid var(--line2); background: var(--deep); }
