@@ -441,8 +441,9 @@ img[loading="lazy"] { background: var(--deep); }
 
 
 /* ---- klien ---- */
-.logo-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
-@media (max-width: 1100px) { .logo-grid { grid-template-columns: repeat(3, 1fr); } }
+.logo-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.logo-tile.with-name { grid-column: span 2; }
+@media (max-width: 1100px) { .logo-grid { grid-template-columns: repeat(3, 1fr); } .logo-tile.with-name { grid-column: 1 / -1; } }
 .logo-tile { display: flex; align-items: center; justify-content: center; height: 160px; padding: 16px 22px; border-radius: 18px; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,.18); transition: transform .3s ease; }
 .logo-tile:hover { transform: translateY(-3px); }
 .logo-tile img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
@@ -654,7 +655,7 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <h2 data-cms="home.klien.judul">Dipercaya oleh.</h2>
         <p class="lead" data-cms="home.klien.lead">Beberapa instansi dan perusahaan yang pernah kami dampingi lewat program pelatihan, asesmen, dan employee gathering.</p>
       </div>
-      <ul class="logo-grid reveal"><li class="logo-tile"><img src="img/klien/bpjs-kesehatan.webp" width="480" height="77" loading="lazy" decoding="async" alt="BPJS Kesehatan"></li><li class="logo-tile"><img src="img/klien/bpjs-corporate-university.webp" width="373" height="420" loading="lazy" decoding="async" alt="Corporate University BPJS Kesehatan"></li><li class="logo-tile"><img src="img/klien/lotte-chemical-titan.webp" width="480" height="216" loading="lazy" decoding="async" alt="Lotte Chemical Titan"></li><li class="logo-tile"><img src="img/klien/politeknik-negeri-jakarta.webp" width="244" height="240" loading="lazy" decoding="async" alt="Politeknik Negeri Jakarta"></li><li class="logo-tile with-name"><img src="img/klien/bpdas-cimanuk-citanduy.webp" width="240" height="240" loading="lazy" decoding="async" alt=""><span class="logo-name"><strong>BPDAS</strong> Cimanuk Citanduy</span></li></ul>
+      <ul class="logo-grid reveal"><li class="logo-tile"><img src="img/klien/bpjs-kesehatan.webp" width="480" height="77" loading="lazy" decoding="async" alt="BPJS Kesehatan"></li><li class="logo-tile"><img src="img/klien/bpjs-corporate-university.webp" width="373" height="420" loading="lazy" decoding="async" alt="Corporate University BPJS Kesehatan"></li><li class="logo-tile"><img src="img/klien/bpjs-rumah-konseling.webp" width="420" height="409" loading="lazy" decoding="async" alt="Rumah Konseling BPJS Kesehatan"></li><li class="logo-tile"><img src="img/klien/bpjs-kesehatan-mental.webp" width="420" height="288" loading="lazy" decoding="async" alt="Program Kesehatan Mental Pegawai BPJS Kesehatan"></li><li class="logo-tile"><img src="img/klien/lotte-chemical-titan.webp" width="480" height="216" loading="lazy" decoding="async" alt="Lotte Chemical Titan"></li><li class="logo-tile"><img src="img/klien/politeknik-negeri-jakarta.webp" width="244" height="240" loading="lazy" decoding="async" alt="Politeknik Negeri Jakarta"></li><li class="logo-tile with-name"><img src="img/klien/bpdas-cimanuk-citanduy.webp" width="240" height="240" loading="lazy" decoding="async" alt=""><span class="logo-name"><strong>BPDAS</strong> Cimanuk Citanduy</span></li></ul>
     </div>
   </section>
 
