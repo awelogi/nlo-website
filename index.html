@@ -439,6 +439,13 @@ img[loading="lazy"] { background: var(--deep); }
 }
 @media (prefers-reduced-motion: reduce) { .stage-panel.flash { animation: none; } }
 
+
+/* ---- klien ---- */
+.logo-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.logo-tile { display: flex; align-items: center; justify-content: center; height: 150px; padding: 22px 26px; border-radius: 18px; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,.18); transition: transform .3s ease; }
+.logo-tile:hover { transform: translateY(-3px); }
+.logo-tile img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+@media (max-width: 860px) { .logo-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } .logo-tile { height: 120px; padding: 16px 18px; } }
 /* ---- galeri ---- */
 .gal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
 .gal-item { margin: 0; cursor: zoom-in; border-radius: 16px; overflow: hidden; border: 1px solid var(--line2); background: var(--deep); }
@@ -477,7 +484,7 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
   </div>
 </header>
 
-<nav class="rail" aria-label="Perjalanan halaman"><div class="rail-track"><div class="rail-fill"></div></div><ol><li><a href="#layanan" data-sec="layanan"><span class="rail-dot"></span><span class="rail-lbl">Layanan</span></a></li><li><a href="#tentang" data-sec="tentang"><span class="rail-dot"></span><span class="rail-lbl">Tentang</span></a></li><li><a href="#alur" data-sec="alur"><span class="rail-dot"></span><span class="rail-lbl">Alur karier</span></a></li><li><a href="#riset" data-sec="riset"><span class="rail-dot"></span><span class="rail-lbl">Riset</span></a></li><li><a href="#gathering" data-sec="gathering"><span class="rail-dot"></span><span class="rail-lbl">Gathering</span></a></li><li><a href="#pendekatan" data-sec="pendekatan"><span class="rail-dot"></span><span class="rail-lbl">Pendekatan</span></a></li><li><a href="#kerjasama" data-sec="kerjasama"><span class="rail-dot"></span><span class="rail-lbl">Cara kerja sama</span></a></li><li><a href="#kontak" data-sec="kontak"><span class="rail-dot"></span><span class="rail-lbl">Kontak</span></a></li></ol></nav>
+<nav class="rail" aria-label="Perjalanan halaman"><div class="rail-track"><div class="rail-fill"></div></div><ol><li><a href="#layanan" data-sec="layanan"><span class="rail-dot"></span><span class="rail-lbl">Layanan</span></a></li><li><a href="#tentang" data-sec="tentang"><span class="rail-dot"></span><span class="rail-lbl">Tentang</span></a></li><li><a href="#alur" data-sec="alur"><span class="rail-dot"></span><span class="rail-lbl">Alur karier</span></a></li><li><a href="#riset" data-sec="riset"><span class="rail-dot"></span><span class="rail-lbl">Riset</span></a></li><li><a href="#gathering" data-sec="gathering"><span class="rail-dot"></span><span class="rail-lbl">Gathering</span></a></li><li><a href="#klien" data-sec="klien"><span class="rail-dot"></span><span class="rail-lbl">Klien</span></a></li><li><a href="#pendekatan" data-sec="pendekatan"><span class="rail-dot"></span><span class="rail-lbl">Pendekatan</span></a></li><li><a href="#kerjasama" data-sec="kerjasama"><span class="rail-dot"></span><span class="rail-lbl">Cara kerja sama</span></a></li><li><a href="#kontak" data-sec="kontak"><span class="rail-dot"></span><span class="rail-lbl">Kontak</span></a></li></ol></nav>
 <div class="rail-bar" aria-hidden="true"><div></div></div>
 <main id="top">
 
@@ -631,6 +638,17 @@ dialog.lightbox button { position: absolute; top: 8px; right: 8px; background: r
         <p class="lead" data-cms="home.galeri.lead">Momen dari program yang sudah kami jalankan bersama tim klien.</p>
       </div>
       <div class="gal-grid"></div>
+    </div>
+  </section>
+
+  <!-- Klien -->
+  <section class="section bg-deep" id="klien">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 data-cms="home.klien.judul">Dipercaya oleh.</h2>
+        <p class="lead" data-cms="home.klien.lead">Beberapa instansi dan perusahaan yang pernah kami dampingi lewat program pelatihan, asesmen, dan employee gathering.</p>
+      </div>
+      <ul class="logo-grid reveal"><li class="logo-tile"><img src="img/klien/bpjs-kesehatan.webp" width="480" height="77" loading="lazy" decoding="async" alt="BPJS Kesehatan"></li><li class="logo-tile"><img src="img/klien/lotte-chemical-titan.webp" width="480" height="216" loading="lazy" decoding="async" alt="Lotte Chemical Titan"></li><li class="logo-tile"><img src="img/klien/politeknik-negeri-jakarta.webp" width="244" height="240" loading="lazy" decoding="async" alt="Politeknik Negeri Jakarta"></li><li class="logo-tile"><img src="img/klien/klien-pohon.webp" width="240" height="240" loading="lazy" decoding="async" alt="Klien NLO"></li></ul>
     </div>
   </section>
 

@@ -161,6 +161,22 @@
    "multiline": false
   },
   {
+   "key": "home.klien.judul",
+   "page": "home",
+   "group": "Klien",
+   "label": "Judul",
+   "default": "Dipercaya oleh.",
+   "multiline": false
+  },
+  {
+   "key": "home.klien.lead",
+   "page": "home",
+   "group": "Klien",
+   "label": "Paragraf pembuka",
+   "default": "Beberapa instansi dan perusahaan yang pernah kami dampingi lewat program pelatihan, asesmen, dan employee gathering.",
+   "multiline": true
+  },
+  {
    "key": "kontak.telepon",
    "page": "kontak",
    "group": "Kontak",
