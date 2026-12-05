@@ -102,6 +102,14 @@ Tidak ada proses build. File yang perlu ditimpa saat pembaruan hanyalah file yan
 Di **Settings > Pages > Custom domain**, isi misalnya `needlearningorganizer.com`, lalu di penyedia domain buat record `CNAME` `www` ke `awelogi.github.io` (atau 4 record `A` sesuai panduan GitHub untuk domain utama). Setelah itu perbarui **Site URL** dan **Redirect URLs** di Supabase ke domain baru.
 Ganti juga semua `https://awelogi.github.io/nlo-website/` dengan domain baru di `index.html`, `gathering/index.html` (tag `canonical`, `og:url`, `og:image`, `twitter:image`, dan data JSON-LD) serta di `sitemap.xml`. Di `404.html`, ganti awalan `/nlo-website/` menjadi `/`.
 
+## Keamanan
+- **Kunci di repo:** `assets/config.js` hanya berisi kunci publik (`anon`). Kunci `service_role`/secret tidak pernah disimpan di repo.
+- **Database:** Row Level Security aktif di `admins`, `site_content`, dan `gallery`. Publik hanya bisa membaca; menulis, mengubah, dan menghapus hanya untuk akun yang terdaftar di tabel `admins`.
+- **Penyimpanan foto:** bucket `site-media` publik untuk dibaca, tetapi daftar isinya tidak bisa dilihat; unggah, ganti, dan hapus hanya untuk admin. Maksimal 5 MB, hanya WebP/JPEG/PNG.
+- **Pendaftaran akun:** dimatikan. Admin baru ditambahkan manual (lihat langkah 4).
+- **Content-Security-Policy:** setiap halaman membatasi skrip, gambar, dan koneksi hanya ke situs ini dan proyek Supabase NLO. Jika ganti proyek Supabase atau domain, perbarui alamat `tlhtbaiqifdkokqwxepa.supabase.co` di tag `Content-Security-Policy` pada `index.html`, `gathering/index.html`, `404.html`, dan `admin/index.html`.
+- **Halaman admin:** pustaka supabase-js dari jsDelivr dikunci dengan hash SRI (`integrity`). Jika versinya dinaikkan, hash harus dihitung ulang: `curl -s URL | openssl dgst -sha384 -binary | openssl base64 -A`. Halaman admin juga menolak dimuat di dalam frame situs lain.
+
 ---
 
 ## Catatan teknis

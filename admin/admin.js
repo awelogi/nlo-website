@@ -1,3 +1,5 @@
+/* Cegah halaman admin dimuat di dalam frame situs lain (clickjacking). */
+if (window.top !== window.self) { document.documentElement.style.display = "none"; throw new Error("framed"); }
 /* Admin NLO: login, edit teks, ganti foto, kelola galeri, ganti kata sandi. */
 (function () {
   "use strict";
